@@ -43,5 +43,4 @@
 
 
 
-### FAQ
-* [FAQ](https://support.adfurikun.jp/hc/ja)
+### [FAQ](https://support.adfurikun.jp/hc/ja)
