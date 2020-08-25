@@ -1,4 +1,4 @@
-## <a id="processbuilder"></a>1-4-1. iOSビルド設定自動化
+## iOSビルド設定自動化
 
 バージョン2.0より、Xcodeのビルド設定（標準フレームワーク / Other Linker Flags 等）の追加作業を自動化する**AdfurikunMovieRewardPostProcess**クラスが、パッケージの**Assets/Editor**ディレクトリに 同梱されています。こちらのスクリプトをご利用になることで、ビルド後のXcodeでの追加作業が不要になります。
 
