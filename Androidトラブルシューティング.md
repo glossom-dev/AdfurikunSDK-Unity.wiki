@@ -1,6 +1,6 @@
-## <a id="other"></a>1-6. その他 (Android)
+## その他 (Android)
 
-### <a id="setting-inspection"></a>SDK 検証
+### SDK 検証
   
 SDK導入後、テストモードにてSDKが正常に導入されているかを、下記手順にてチェックすることができます。<br>
   
