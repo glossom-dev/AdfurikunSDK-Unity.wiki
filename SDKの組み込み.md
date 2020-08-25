@@ -16,11 +16,11 @@
 <span style="color:red;">＊アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
 [対応バージョン・要件](/requirements.md)
 
-![Sdk Setting](../images/setting/1-1-1.png)
+![Sdk Setting](images/setting/1-1-1.png)
 
 ⑤ 広告を表示するSceneにGame Objectを作成します
 
-![Sdk Setting](../images/setting/1-1-2.png)
+![Sdk Setting](images/setting/1-1-2.png)
  
 ⑥ 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
 
@@ -30,11 +30,11 @@
 　　静止画Rectangle：** AdfurikunRectangleUtility **  
 　　静止画Banner：** AdfurikunBannerUtility **  
 
-![Sdk Setting](../images/setting/1-1-2-2.png)
+![Sdk Setting](images/setting/1-1-2-2.png)
 
 ⑦ config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
 
-![Sdk Setting](../images/setting/1-1-3.png) 
+![Sdk Setting](images/setting/1-1-3.png) 
 
 ## <a id="about-unitypackage"></a>1-1-2. unitypackage 違いについて
 
@@ -60,4 +60,4 @@ Google Play services SDKをインクルードした動画リワード Unity版�
 
 Macで開発する場合、初回インポート時にTapjoyのリソースに関して以下のようなエラーが出力される可能性がありますが、ビルドまたはエクスポートに影響を及ぼすものではございません。ログをClearして開発を続けていただくか、エラーを出力しているリソースをMacで一度保存し直していただくとエラーが出力されなくなります。
 
-![import error](../images/setting/1-1-4.png)
+![import error](images/setting/1-1-4.png)
