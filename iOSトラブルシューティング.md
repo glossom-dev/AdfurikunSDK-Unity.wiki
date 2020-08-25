@@ -15,7 +15,7 @@
 
 アプリのLocalizations設定で「Japanese (ja)」を追加してください。
 
-![Localization](../images/setting/1-5-2.png)
+![Localization](images/setting/1-5-2.png)
 
 もし日本のユーザーを想定したアプリに於いて、iOS11で広告が表示されない事象が発生した場合は、
 App Storeに登録されているアプリの言語が「英語」のみになっていないかご確認ください。
@@ -26,7 +26,7 @@ xcode 7でのビルドの際に「~build for newer iOS version (*.*) than being 
  
 <例>  
  
-![Sdk Setting](../images/setting/1-8-1.png)
+![Sdk Setting](images/setting/1-8-1.png)
  
 ### Xcode7対応について
  
