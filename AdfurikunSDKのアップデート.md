@@ -24,7 +24,7 @@ SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3
  
 ④ バックアップしたAndroidManifest.xmlから、開発者様側が追記した箇所を、新しい方  AndroidManifest.xml に補完してください。
   
-![Sdk Setting](../images/setting/1-5-1.png)
+![Sdk Setting](images/setting/1-5-1.png)
   
 ## <a id="sdk-update-ios"></a> SDK アップデート (iOS)
 
