@@ -24,11 +24,13 @@
  
 ⑥ 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
 
-　　動画Reward：** AdfurikunMovieRewardUtility **  
-　　動画&静止画Interstitial：** AdfurikunInterstitialUtility **  
-　　動画&静止画Native：** AdfurikunNativeAdViewUtility **  
-　　静止画Rectangle：** AdfurikunRectangleUtility **  
-　　静止画Banner：** AdfurikunBannerUtility **  
+広告タイプ | Script
+:--- | :---
+動画Reward | AdfurikunMovieRewardUtility
+動画&静止画Interstitial | AdfurikunInterstitialUtility
+動画&静止画Native | AdfurikunNativeAdViewUtility
+静止画Rectangle | AdfurikunRectangleUtility
+静止画Banner | AdfurikunBannerUtility
 
 ![Sdk Setting](images/setting/1-1-2-2.png)
 
