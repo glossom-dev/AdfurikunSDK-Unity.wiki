@@ -1,4 +1,4 @@
-## 1-3-1. アドフリくんSDK 2.xから3.xにアップデートする場合
+## アドフリくんSDK 2.xから3.xにアップデートする場合
 SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3.0.0からのファイル名が変わりました。
 
 そのため、Importされている2.xのファイルは一旦削除してからSDK 3.xを再度Importする必要があります。
@@ -10,7 +10,7 @@ SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3
 /Assets/Plugins/iOS/ADFMovie*<br>
 
 
-## <a id="sdk-update-android"></a>1-3-2. SDK アップデート (Android)
+## <a id="sdk-update-android"></a> SDK アップデート (Android)
 
 ① 予め、対象プロジェクト  Assets/Plugins/Android にある**AndroidManifest.xml**バックアップを取っておきます。 (各アドネットワークのSDKは、更新前に削除して下さい )  
 <span style="color:red;">注意: AndroidManifest.xml unitypackage 読み込み時に上書きされます</span>  
@@ -26,7 +26,7 @@ SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3
   
 ![Sdk Setting](../images/setting/1-5-1.png)
   
-## <a id="sdk-update-ios"></a>1-3-3. SDK アップデート (iOS)
+## <a id="sdk-update-ios"></a> SDK アップデート (iOS)
 
 ① Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内で、ファイル名が「**ADF**」で始まるファイルを全て削除します。（ADFMovieReward.frameworkも削除します）
 
