@@ -15,11 +15,11 @@ SDK導入後、テストモードにてSDKが正常に導入されているか�
  
 ② アプリを実行してログを確認します。
  
-![Sdk Setting](../images/setting/1-9-1.png)
+![Sdk Setting](images/setting/1-9-1.png)
   
 ③ アプリで使用するアドネットワークの「**Result**」 の箇所の「** Adapter** 」、「** Activity** 」、「**MetaData** 」、「**Permission**」が全て** OK **になっていることをご確認ください。<br>
  
-![Sdk Setting](../images/setting/1-9-2.png)
+![Sdk Setting](images/setting/1-9-2.png)
   
 NGの場合は、下記をご確認ください。<br>
  
