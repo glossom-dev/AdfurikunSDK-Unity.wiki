@@ -1,4 +1,4 @@
-## <a id="device-test-android"></a>1-2-1. 実機確認 (Android)
+## 実機確認 (Android)
 
 ① File > Build Settings でビルド画面を開き、 Androidを選択します。  
 ② 「Build And Run」ボタンを押下して、実機端末で起動確認ができたら完了です。  
