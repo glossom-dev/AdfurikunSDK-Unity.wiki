@@ -1,4 +1,4 @@
-##<a id="device-test-ios"></a>1-2-2. 実機確認 (iOS)
+## 実機確認 (iOS)
 
 ① File > Build Settings でビルド設定画面を開き「Player Settings」ボタンを押下します。  
 ② Inspector 「Target iOS Version」を iOS 7.0 以上に設定します。
