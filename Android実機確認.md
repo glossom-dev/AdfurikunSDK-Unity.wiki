@@ -3,7 +3,7 @@
 ① File > Build Settings でビルド画面を開き、 Androidを選択します。  
 ② 「Build And Run」ボタンを押下して、実機端末で起動確認ができたら完了です。  
 
-![Sdk Setting](../images/setting/1-3-1.png) 
+![Sdk Setting](images/setting/1-3-1.png) 
  
 **■<span style="color:red;">インタースティシャル広告の表示に関して</span>**
   
