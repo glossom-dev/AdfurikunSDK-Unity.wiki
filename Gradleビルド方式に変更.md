@@ -4,7 +4,7 @@
 「Assets/Plugins/Android/mainTemplate.gradle」を
 メニュー「File -> Build Settings -> Player Settings 」から以下の画面を開き、赤い枠の様に設定
 
-![template](../images/setting/enable-gradle-template.png)
+![template](images/setting/enable-gradle-template.png)
 
 ### 2. 生成されたカスタムのbuild.gradleテンプレートに導入ライブラリを追記<br>
 ① アドネットワークを設定<br>
