@@ -34,3 +34,9 @@ public static void SetMovieSoundState(bool state)
 広告の音を出力設定をします。デフォルト設定ではリワード、インタースティシャルは音有り、ネイティブは音無しです。
 
 ---
+
+```C#
+public static void SetTestMode(bool mode)
+```
+
+広告をテストモードで配信するかを設定します。アプリをリリースする時はfalseにして下さい。
