@@ -1,9 +1,9 @@
-##Facebook Audience Network
+## Facebook Audience Network
 
 ■導入手順<br>
 
-① **Facebook Audience Network SDKをアプリのプロジェクトへ導入**<br>
-SDKをアプリの[libs]フォルダへコピーします。
+① **Facebook Audience Network SDKをアプリのプロジェクトへ導入**<br>
+SDKをアプリの[libs]フォルダへコピーします。
 
 <a id="setting-permission"></a>② **AndroidManifest.xmlに記述を追加**<br>
 以下の内容を追加します。
@@ -11,13 +11,13 @@ SDKをアプリの[libs]フォルダへコピーします。
 ■ uses-permission
  
 ```xml
-AAR内で定義されていますので、実行時にマージされて有効になります。
+AAR内で定義されていますので、実行時にマージされて有効になります。
 ```
 
 ■ activity
  
 ```xml
-AAR内で定義されていますので、実行時にマージされて有効になります。
+AAR内で定義されていますので、実行時にマージされて有効になります。
 ```
 
 ② **ProGuardの設定**<br>
