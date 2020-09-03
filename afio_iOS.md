@@ -9,7 +9,7 @@ iOS 8.0 以降、 Xcode 9 以降
 ①サンプル内の **adnetworks/Afio** フォルダをXcodeにドラッグ&ドロップします。<br>
 「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
 
-![AfiO](../images/adnetwork-ios/afio/1-1-1.png)
+![AfiO](./images/adnetwork-ios/afio/1-1-1.png)
 
 ②Build Phases > Link Binary With Libraries を展開して+ボタンを押下します。
 
