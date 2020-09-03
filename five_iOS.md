@@ -7,7 +7,7 @@
 ① サンプル内の **adnetworks/Five** フォルダをXcodeにドラッグ&ドロップします。<br>
 「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
 
-![Five](./images/adnetwork-ios/Five/1-1-1.png)
+![Five](./images/adnetwork-ios/five/1-1-1.png)
 
 ② Build Phases > Link Binary With Libraries を展開して+ボタンを押下します。
  
@@ -18,7 +18,7 @@ AdSupport / AVFoundation / CoreMedia / CoreTelephony / SystemConfiguration
 ※他のSDKにて導入済のフレームワークは省略して下さい。
 </span>
  
-![Five](./images/adnetwork-ios/Five/1-1-2.png)
+![Five](./images/adnetwork-ios/five/1-1-2.png)
   
 ④ アドフリくん動画リワードSDKのimportの後で、下記ヘッダをimportして下さい。
  
@@ -29,7 +29,7 @@ AdSupport / AVFoundation / CoreMedia / CoreTelephony / SystemConfiguration
   
 ⑤ [ARC環境でない場合]**Build Phases > Compile Sources**を展開して、<br>**MovieInterstitial6008.m** の**Compiler Flags**に「**-fobjc-arc**」を追加して下さい。
  
-![Five](./images/adnetwork-ios/Five/1-1-3.png)
+![Five](./images/adnetwork-ios/five/1-1-3.png)
  
 ### テストモードから本番モードへの切り替え
 
