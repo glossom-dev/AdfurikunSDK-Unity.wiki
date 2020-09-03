@@ -1,8 +1,8 @@
-##Facebook Audience Network(リワード・インタースティシャル・ネイティブ)
+## Facebook Audience Network(リワード・インタースティシャル・ネイティブ)
 
 ### 導入手順
 
-<span style="color:red;">※[iOSビルド設定自動化スクリプト](/setting/ios-automation.html)をご利用の場合はこちらの手順は必要ありません</span>
+<span style="color:red;">※[iOSビルド設定自動化スクリプト](/setting/ios-automation.html)をご利用の場合はこちらの手順は必要ありません</span>
 
 ① サンプル内の **adnetworks/FAN** フォルダをXcodeにドラッグ&ドロップします。<br>
 「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
@@ -15,10 +15,10 @@
 //アドフリくん動画リワード (FAN)のインポート
 #import "MovieReward6016.h"
 
-//アドフリくん動画インタースティシャル (FAN)のインポート
+//アドフリくん動画インタースティシャル (FAN)のインポート
 #import "MovieInterstitial6016.h"
 
-//アドフリくん動画ネイティブ (FAN)のインポート
+//アドフリくん動画ネイティブ (FAN)のインポート
 #import "MovieNative6016.h"
 ```
   
