@@ -2,12 +2,12 @@
 
 ### 導入手順
  
-<span style="color:red;">※[iOSビルド設定自動化スクリプト](/setting/ios-automation.html)をご利用の場合はこちらの手順は必要ありません</span>
+<span style="color:red;">※[iOSビルド設定自動化スクリプト](/setting/ios-automation.html)をご利用の場合はこちらの手順は必要ありません</span>
 
 ① サンプル内の **adnetworks/Tapjoy** フォルダをXcodeにドラッグ&ドロップします。<br>
 「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
 
-![Tapjoy](../images/adnetwork-ios/tapjoy/1-1-1.png)
+![Tapjoy](./images/adnetwork-ios/tapjoy/1-1-1.png)
 
 ② Build Phases > Link Binary With Libraries を展開して+ボタンを押下します。
  
@@ -21,7 +21,7 @@ AdSupport / CFNetwork / CoreData / CoreGraphics / <span style="color:red;">CoreL
 ※CoreLocation (SDK 11.9.0 以降ではオプション)<br>
 ※MessageUI (SDK 11.9.0 以降では不要)<br>
  
-![Tapjoy](../images/adnetwork-ios/tapjoy/1-1-2.png)
+![Tapjoy](./images/adnetwork-ios/tapjoy/1-1-2.png)
   
 ④ アドフリくん動画リワードSDKのimportの後で、下記ヘッダをimportして下さい。
  
@@ -29,20 +29,20 @@ AdSupport / CFNetwork / CoreData / CoreGraphics / <span style="color:red;">CoreL
 //アドフリくん動画リワード (Tapjoy)のインポート
 #import "MovieReward6005.h"
   
-//アドフリくん動画インタースティシャル (Tapjoy)のインポート
+//アドフリくん動画インタースティシャル (Tapjoy)のインポート
 #import "MovieInterstitial6005.h"
 ```
   
 ⑤ [ARC環境でない場合]**Build Phases > Compile Sources**を展開して、<br>
 **MovieReward6005.m / MovieInterstitial6005.m** の**Compiler Flags**に「**-fobjc-arc**」を追加して下さい。
  
-![Tapjoy](../images/adnetwork-ios/tapjoy/1-1-3.png)
+![Tapjoy](./images/adnetwork-ios/tapjoy/1-1-3.png)
  
-### テストモードから本番モードへの切り替え
+### テストモードから本番モードへの切り替え
 
-Tapjoy テストモード/本番モードの制御は、実装側で行っています。<br>
-(テストモードはTapjoySDK実装関連の全てのアクションを参照可能にします。ログはXcodeコンソールに表示されます。)<br>
-本番で配信する際は、**MovieReward6005.m**の**[Tapjoy setDebugEnabled:YES];**を、コメントアウトして下さい。
+Tapjoy テストモード/本番モードの制御は、実装側で行っています。<br>
+(テストモードはTapjoySDK実装関連の全てのアクションを参照可能にします。ログはXcodeコンソールに表示されます。)<br>
+本番で配信する際は、**MovieReward6005.m**の**[Tapjoy setDebugEnabled:YES];**を、コメントアウトして下さい。
  
 ```objc
 //MovieReward6005.m
@@ -50,7 +50,7 @@ Tapjoy テストモード/本番モードの制御は、実装側で行っ
 ///(略)
 - (void)setData:(NSDictionary *)data {
 	NSLog(@"data %@", data);
-	//こちらのコメントアウトで、本番モードへの切り替えを行う
+	//こちらのコメントアウトで、本番モードへの切り替えを行う
 	//[Tapjoy setDebugEnabled:YES];
 
 /// (略)
