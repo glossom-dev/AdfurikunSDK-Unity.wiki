@@ -1,8 +1,8 @@
-##AdMob(リワード・インタースティシャル)
+## AdMob(リワード・インタースティシャル)
 
 ### 導入手順
 
-<span style="color:red;">※[iOSビルド設定自動化スクリプト](/setting/ios-automation.html)をご利用の場合はこちらの手順は必要ありません</span>
+<span style="color:red;">※[iOSビルド設定自動化スクリプト](/setting/ios-automation.html)をご利用の場合はこちらの手順は必要ありません</span>
 
 ① サンプル内の **adnetworks/AdMob** フォルダをXcodeにドラッグ&ドロップします。<br>
 「Add to targets」で対象のプロジェクトを選択してFinishを押下します。
@@ -15,7 +15,7 @@
 //アドフリくん動画リワード (AdMob)のインポート
 #import "MovieReward6019.h"
 
-//アドフリくん動画インタースティシャル (AdMob)のインポート
+//アドフリくん動画インタースティシャル (AdMob)のインポート
 #import "MovieInterstitial6019.h"
 ```
   
