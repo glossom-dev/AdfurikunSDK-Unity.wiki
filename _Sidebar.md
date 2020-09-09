@@ -30,11 +30,11 @@
 - iOSその他
   - [[iOS実機確認]]
   - [[iOSビルド設定自動化]]
-  - [[iOSアプリ申請時の注意点]]
+  - [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
   - [[iOSトラブルシューティング]]
 - Androidその他
   - [[Android実機確認]]
   - [[64Kを超えるメソット数に達した時の設定]]
   - [[Gradleビルド方式に変更]]
   - [[Androidトラブルシューティング]]
-- [[FAQ]]
+- [FAQ](https://support.adfurikun.jp/hc/ja)
