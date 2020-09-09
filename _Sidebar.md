@@ -1,4 +1,4 @@
-#### Adfurikun Unity SDKについて
+#### AdfurikunUnitySDKについて
 - [[更新履歴]]
   - [[静止画広告SDKから動画広告SDKへの移行について]]
   - [[3.0.0での変更点]]
