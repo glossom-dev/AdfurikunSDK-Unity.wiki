@@ -28,6 +28,7 @@
 * [[AdfurikunSDKのアップデート]]
 * [[フリークエンシーキャップ]]
 * iOSその他
+  * [[AppStore審査(UIWebView)対応]]
   * [[iOS実機確認]]
   * [[iOSビルド設定自動化]]
   * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
