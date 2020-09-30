@@ -22,7 +22,6 @@ private static bool use_Tapjoy = true; //Tapjoyを有効にしたい場合はtru
 private static bool use_Vungle = true; //Vungleを有効にしたい場合はtrue
 private static bool use_Five = true; //Fiveを有効にしたい場合はtrue
 private static bool use_Nend = true; //nendを有効にしたい場合はtrue
-private static bool use_Afio = true; //AfiOを有効にしたい場合はtrue
 private static bool use_Pangle = true; //Pangleを有効にしたい場合はtrue
 private static bool use_AdMob = true; //AdMobを有効にしたい場合はtrue
 ```
