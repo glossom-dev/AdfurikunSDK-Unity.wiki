@@ -27,11 +27,6 @@ xcode 7でのビルドの際に「~build for newer iOS version (*.*) than being 
 <例>  
  
 ![Sdk Setting](images/setting/1-8-1.png)
- 
-### Xcode7対応について
- 
-アドネットワーク毎のXcode7 / iOS9 へ 対応状況 、下記のページを参照下さい。
-https://adfurikun.jp/adfurikun/cms/detail/id/55f240a1c37b62b44000002d
 
 ### ATSについて
 
@@ -47,20 +42,3 @@ https://adfurikun.jp/adfurikun/cms/detail/id/55f240a1c37b62b44000002d
  
 ※上記手順でも改善されない場合は、「Remove Reference」 後、ライブラリをXcode プロジェクトと同じ
 ディレクトリにコピーし、再度ドラッグで追加し直すと改善される場合があります。
- 
-### AdColonyを利用する場合
-
-<span style="color:red;">※[iOSビルド設定自動化スクリプト](/setting/ios-automation.html)をご利用の場合はこちらの手順は必要ありません</span>
-
-AppleはiOS10でカメラやフォトライブラリなど機能を利用する際にその利用用途をplistファイルへ記載するよう要求するようになりました。AdColony SDK がこれら 機能 を使うために、**Xcode8以降でiOS10以降をターゲットにビルドする場合**は、以下の項目をアプリplistファイルに追加してください。plistファイルに利用用途の説明がない場合にAppleによる自動的なリジェクトが発生します。 
- 
-```xml
-<key>NSCalendarsUsageDescription</key>
-<string>Adding events</string>
-<key>NSPhotoLibraryUsageDescription</key>
-<string>Taking selfies</string>
-<key>NSCameraUsageDescription</key>
-<string>Taking selfies</string>
-<key>NSMotionUsageDescription</key>
-<string>Interactive ad controls</string>
-```
