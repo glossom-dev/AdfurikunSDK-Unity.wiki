@@ -19,26 +19,3 @@
 
 もし日本のユーザーを想定したアプリに於いて、iOS11で広告が表示されない事象が発生した場合は、
 App Storeに登録されているアプリの言語が「英語」のみになっていないかご確認ください。
-
-### arm64 deployment targetについて 
- 
-xcode 7でのビルドの際に「~build for newer iOS version (*.*) than being linked (*.*)~」という警告メッセージが表示された場合は、「Build Settings」から「iOS Deployment Target」の項目を検索し、「arm64」の項目を追加し、「ios 7.0」以上を設定すると改善されます。
- 
-<例>  
- 
-![Sdk Setting](images/setting/1-8-1.png)
-
-### ATSについて
-
-対応策としてATSの無効化を表明しているアドネットワークが存在します。
-確実な動画取得を行ないたい場合、導入の際に必ず下記の方法でATSを無効にして下さい。  
-  
-**Edit > Project Settings > Player** からiOSの設定を開き、 **Other Settings > Configuration > Allow downloads over HTTP** のチェックボックスにチェックを入れてください。
- 
-### その他
-
-「ADFMovieReward.framework」「libiPhone-lib.a」など ライブラリ 参照が切れビルドエラーが起きる場合 、
-プロジェクトから参照を削除(「Delete」>「Remove Reference」)し、再度ドラッグで追加し直してください。  
- 
-※上記手順でも改善されない場合は、「Remove Reference」 後、ライブラリをXcode プロジェクトと同じ
-ディレクトリにコピーし、再度ドラッグで追加し直すと改善される場合があります。
