@@ -1,36 +1,90 @@
-## AfiO
+## Afio
 
-■導入手順<br>
+#### 利用可能な広告種類
 
-① **AfiO SDKをアプリのプロジェクトへ導入**<br>
-SDKをアプリの[libs]フォルダへコピーします。
+- リワード広告
+- インタースティシャル広告
+- ネイティブ広告
 
-<a id="setting-permission"></a>② **AndroidManifest.xmlに記述を追加**<br>
+#### 導入手順
+
+公式手順
+https://github.com/amoad/amoad-android-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89
+
+#### ① AfiO SDKをアプリのプロジェクトへ導入
+
+build.gradleに下記の内容を追加してください。
+
+■ build.gradle
+
+```groovy
+repositories {
+    maven {url 'https://github.com/amoad/amoad-android-sdk-maven/raw/master/' }
+}
+
+dependencies {
+    implementation 'com.amoad:amoad-sdk:5.2.17'
+}
+```
+
+#### ② AndroidManifest.xmlに記述を追加 <a id="setting-permission"></a>
+
 以下の内容を追加します。
 
 ■ uses-permission
- 
+
 ```xml
-AAR内で定義されていますので、実行時にマージされて有効になります。
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 ```
+
+- <span style="color:red;">uses-permission 内の他のSDKにて記述済の設定は省略して下さい。</span>
 
 ■ activity
- 
+
 ```xml
 AAR内で定義されていますので、実行時にマージされて有効になります。
 ```
 
-② **ライブラリの追加**<br>
-Assets/Plugins/Android/libs フォルダーに下記ライブラリを追加してください。  
+#### ③ ProGuardの設定
 
-- appcompat-v7-x.x.x.aar
-- constraint-layout-x.x.x.aar
-
-③ **ProGuardの設定**<br>
 proguard-rules.proに以下の内容を追加します。
 
-```pro
+```
 -keep class com.amoad.** { *; }
 -keep interface com.amoad.** { *; }
 -dontwarn com.amoad.**
+```
+
+#### ④ Android9.0にてHTTP通信禁止された件の対応方法
+
+Android9.0はデフォルトHTTPS以外の通信は禁止してます、Afio側はまだHTTPS通信に変更してないため、Android9.0上通信できないため、広告在庫来ない。
+強制HTTP通信を許可する設定が必要：
+
+1. *AndroidManifest.xmlにnetworkSecurityConfigの設定がある時*
+```
+<application>
+    android:networkSecurityConfig="@xml/network_security_config"
+</application>
+```
+
+network_security_config.xml中の以下のbase-configにcleartextTrafficPermittedを
+trueに設定
+```
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
+```
+
+2. *AndroidManifest.xmlにnetworkSecurityConfigの設定がない時*
+
+直接AndroidManifest.xmlにusesCleartextTrafficをtrueに設定
+```
+<application>
+    android:usesCleartextTraffic="true"
+</application>
 ```
