@@ -1,5 +1,7 @@
 ## Gradleビルド方式に変更(Android)
 
+　<span style="color:red;">＊Unity 2019.3.1〜Unity 2019.3.6までbuild.gradleが反映できない問題があるので、Unity 2019.3.7以上を利用する必要があります。</span>
+
 ### 1. カスタムのbuild.gradleテンプレートを生成
 「Assets/Plugins/Android/mainTemplate.gradle」を
 メニュー「File -> Build Settings -> Player Settings 」から以下の画面を開き、赤い枠の様に設定
@@ -105,7 +107,7 @@ dependencies {
 **DEPS**}
 ```
 
-③ サポートライブラリを設定(mainTemplate.gradle)<br>
+③ サポートライブラリを設定(launcherTemplate.gradle)<br>
 ```xml
 dependencies {
     // AndroidXライブラリ
@@ -119,14 +121,6 @@ dependencies {
     // Kotlin
     implementation 'org.jetbrains.kotlin:kotlin-stdlib:x.x.x'
 **DEPS**}
-
-// プロジェクトでandroidxライブラリを使用する設定
-([rootProject] + (rootProject.subprojects as List)).each {
-    ext {
-        it.setProperty("android.useAndroidX", true)
-        it.setProperty("android.enableJetifier", true)
-    }
-}
 ```
 
 ④プロジェクトでandroidxライブラリを使用する設定(gradleTemplate.properties)<br>
