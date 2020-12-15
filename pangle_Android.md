@@ -4,6 +4,7 @@
 
 - リワード広告
 - インタースティシャル広告
+- ネイティブ広告
 
 #### 導入手順
 
@@ -13,7 +14,7 @@ build.gradleに下記の内容を追加してください。
 
 ```
 dependencies {
-    implementation files('libs/pangle-sdk-3.1.0.1.aar')
+    implementation files('libs/pangle-sdk-3.1.7.5.aar')
 }
 ```
 

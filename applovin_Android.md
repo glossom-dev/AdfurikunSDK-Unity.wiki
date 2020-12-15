@@ -4,12 +4,11 @@
 
 - リワード広告
 - インタースティシャル広告
-- ネイティブ広告
 - バナー広告
 
 #### 配信条件に関して
 
-- Applovinの動画広告は、現状 **Android 4.2 (API 17)** 以上の端末にのみ配信する設定になっております。こちらは動画リワード動画インタースティシャル・動画ネイティブに共通した仕様です。
+- Applovinの動画広告は、現状 **Android 4.2 (API 17)** 以上の端末にのみ配信する設定になっております。こちらは動画リワード・インタースティシャルに共通した仕様です。
 
 #### 導入手順
 [ADNW導入方法](https://git.gree-dev.net/ren-fujii/ADF_manual_Android/wiki/SDKの組み込み#2-adnetworkの導入-)既にこちらの方法で導入している場合は不要です。
@@ -26,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.applovin:applovin-sdk:9.13.4'
+    implementation 'com.applovin:applovin-sdk:9.14.8'
 }
 ```
 
