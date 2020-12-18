@@ -1,5 +1,11 @@
 ## その他 (iOS)
 
+### AdMob ネイティブ広告ロード時クラッシュする場合
+
+Xcodeプロジェクトの TARGETS「Unity-iPhone」→「Build Phases」→「Copy Bundle Resources」にXcodeプロジェクト内の「Libraries/Plugins/iOS/adnetworks/AdMob/MovieNativeAdView6019.xib」 ファイルを追加して下さい。
+
+![admob](images/trouble/admob.png)
+
 ### iOS 11対応
 
 #### <a id="ios11-localizations"></a>iOS 11端末に国内向けアドネットワークの広告が配信されない事象について

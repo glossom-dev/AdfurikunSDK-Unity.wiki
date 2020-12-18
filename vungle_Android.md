@@ -4,7 +4,6 @@
 
 - リワード広告
 - インタースティシャル広告
-- ネイティブ広告（FLEX）
 
 #### 導入手順
 
@@ -23,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.github.vungle:vungle-android-sdk:6.7.1'
+    implementation 'com.github.vungle:vungle-android-sdk:6.8.1'
 }
 
 //com.google.android.gms:play-services-ads:x.y.zを設定しますと

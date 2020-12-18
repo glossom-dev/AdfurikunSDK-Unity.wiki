@@ -23,7 +23,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.facebook.android:audience-network-sdk:5.11.0'
+    implementation 'com.facebook.android:audience-network-sdk:6.2.0'
 }
 ```
 

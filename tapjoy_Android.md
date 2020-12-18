@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.tapjoy:tapjoy-android-sdk:12.6.1'
+    implementation 'com.tapjoy:tapjoy-android-sdk:12.7.1'
 }
 ```
 
