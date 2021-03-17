@@ -48,17 +48,29 @@ bannerUtility.onClicked = this.onClicked;
 
 ```
 // 広告読み込み完了
-void onLoadFinish(string appId);
+void onLoadFinish(string appId)
+{
+}
 // 広告読み込み失敗
-void onLoadError(string appId, int errorCode);
+void onLoadError(string appId, int errorCode)
+{
+}
 // 再生開始
-void onPlayStart(string appId);
+void onPlayStart(string appId)
+{
+}
 // 再生開始
-void onPlayFinish(string appId, bool isVideo);
+void onPlayFinish(string appId, bool isVideo)
+{
+}
 // 再生失敗
-void onPlayError(string appId, string errorCode);
+void onPlayError(string appId, string errorCode)
+{
+}
 // 広告クリック
-void onClicked(string appId);
+void onClicked(string appId)
+{
+}
 ```
 
 #### 広告取得

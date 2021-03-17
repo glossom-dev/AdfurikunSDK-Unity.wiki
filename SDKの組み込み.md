@@ -14,7 +14,7 @@
 	- **adfurikunPlugin_nogooglelib**/AdfurikunPlugins_r[version].unitypackage  
 
 <span style="color:red;">＊アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
-[対応バージョン・要件](/requirements.md)
+[対応バージョン・要件](対応バージョン・要件)
 
 ![Sdk Setting](images/setting/1-1-1.png)
 
