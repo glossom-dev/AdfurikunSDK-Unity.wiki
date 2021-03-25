@@ -1,6 +1,7 @@
 ## Gradleビルド方式に変更(Android)
 
-　<span style="color:red;">＊Unity 2019.3.1〜Unity 2019.3.6までbuild.gradleが反映できない問題があるので、Unity 2019.3.7以上を利用する必要があります。</span>
+　<span style="color:red;">＊Unity 2019.3.1〜Unity 2019.3.6までbuild.gradleが反映できない問題があるので、Unity 2019.3.7以上を利用する必要があります。</span><br>
+　<span style="color:red;">＊Pangle SDK 3.4.1.1以上　または　MoPub SDK 5.16.0以上を導入する時、「com.android.tools.build:gradle」のバージョンを「3.4.0」→「3.4.3」に更新する必要があります。</span>
 
 ### 1. カスタムのbuild.gradleテンプレートを生成
 「Assets/Plugins/Android/mainTemplate.gradle」を
@@ -46,6 +47,7 @@ dependencies {
     implementation 'com.facebook.android:audience-network-sdk:x.x.x'    // Fan
 **DEPS**}
 ```
+アドフリくんサンプルの「../AdfurikunSample_unity/Assets/Plugins/Android/mainTemplate_unity_low_version_only.gradle」を参考下さい。
 
 ② サポートライブラリを設定(mainTemplate.gradle)<br>
 ```xml
@@ -70,6 +72,7 @@ dependencies {
     }
 }
 ```
+アドフリくんサンプルの「../AdfurikunSample_unity/Assets/Plugins/Android/mainTemplate_unity_low_version_only.gradle」を参考下さい。
 
 #### ●新しいUnityVersion
 ① アドネットワークのMavenURLを設定(baseProjectTemplate.gradle)<br>
@@ -90,6 +93,7 @@ allprojects {
     }
 }
 ```
+アドフリくんサンプルの「../AdfurikunSample_unity/Assets/Plugins/Android/baseProjectTemplate.gradle」を参考下さい。
 
 ② アドネットワークを設定(launcherTemplate.gradle)<br>
 ```xml
@@ -106,6 +110,7 @@ dependencies {
     implementation 'com.facebook.android:audience-network-sdk:x.x.x'    // Fan
 **DEPS**}
 ```
+アドフリくんサンプルの「../AdfurikunSample_unity/Assets/Plugins/Android/launcherTemplate.gradle」を参考下さい。
 
 ③ サポートライブラリを設定(launcherTemplate.gradle)<br>
 ```xml
@@ -122,11 +127,13 @@ dependencies {
     implementation 'org.jetbrains.kotlin:kotlin-stdlib:x.x.x'
 **DEPS**}
 ```
+アドフリくんサンプルの「../AdfurikunSample_unity/Assets/Plugins/Android/launcherTemplate.gradle」を参考下さい。
 
 ④プロジェクトでandroidxライブラリを使用する設定(gradleTemplate.properties)<br>
 ```xml
 android.useAndroidX=true
 android.enableJetifier=true
 ```
+アドフリくんサンプルの「../AdfurikunSample_unity/Assets/Plugins/Android/gradleTemplate.properties」を参考下さい。
 
 　<span style="color:red;">＊AndroidXに基づく依存関係を含まれているアドネットワークが存在しているので、AndroidXライブラリを追記する必要があります。</span>
