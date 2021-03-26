@@ -7,7 +7,6 @@
 
 ### SDKの組み込み
 * [[SDKの組み込み]]
-* (任意)[[アドネットワーク別導入方法]]
 
 ### 広告SDKの実装
 * リワード広告
@@ -33,7 +32,7 @@
   * [[iOS実機確認]]
   * [[iOSビルド設定自動化]]
   * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
-  * [iOS14対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について/36943ff0790e626a9e8c604be61957096299ae39)
+  * [iOS14対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について)
   * [[iOSトラブルシューティング]]
 * Androidその他
   * [[Android実機確認]]

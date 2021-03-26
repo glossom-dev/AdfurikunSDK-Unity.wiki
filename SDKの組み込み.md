@@ -14,7 +14,7 @@
 	- **adfurikunPlugin_nogooglelib**/AdfurikunPlugins_r[version].unitypackage  
 
 <span style="color:red;">＊アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
-[対応バージョン・要件](/requirements.md)
+[対応バージョン・要件](対応バージョン・要件)
 
 ![Sdk Setting](images/setting/1-1-1.png)
 
@@ -63,3 +63,9 @@ Google Play services SDKをインクルードした動画リワード Unity版�
 Macで開発する場合、初回インポート時にTapjoyのリソースに関して以下のようなエラーが出力される可能性がありますが、ビルドまたはエクスポートに影響を及ぼすものではございません。ログをClearして開発を続けていただくか、エラーを出力しているリソースをMacで一度保存し直していただくとエラーが出力されなくなります。
 
 ![import error](images/setting/1-1-4.png)
+
+
+## AndroidのGradle関連に関する注意
+
+Unityプラットホームバージョン毎にGradle方式及び中身が変わるため、パッケージのGradle関連ファイルを使うと、ビルドエラーが発生する場合があります。<br>
+ビルドエラーが発生した時、[[Gradleビルド方式に変更]]を参考して、手動で導入して下さい。
