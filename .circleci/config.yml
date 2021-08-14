@@ -33,7 +33,7 @@ jobs:
             git remote add wiki https://github.com/gree-glossom/gls-adfurikunsdk-unity-manual.wiki.git
       - publish_to_wiki:
             wiki_name: wiki
-            fingerprint: "a1:ec:58:e7:41:08:9b:b7:46:3b:0d:91:e6:2e:c7:3f"
+            fingerprint: "5c:65:f8:0a:64:ca:bb:a4:0e:e3:8f:b6:c8:a1:69:d5"
 
   publish_public:
     machine:
