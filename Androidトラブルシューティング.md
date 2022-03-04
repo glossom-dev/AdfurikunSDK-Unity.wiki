@@ -4,7 +4,7 @@
   
 SDK導入後、テストモードにてSDKが正常に導入されているかを、下記手順にてチェックすることができます。<br>
   
-① AndroidManifest.xmlのテストモード設定を**true**にします。
+1, AndroidManifest.xmlのテストモード設定を**true**にします。
  
 ```xml
 <!-- アドフリくんデバッグログ -->
@@ -13,11 +13,11 @@ SDK導入後、テストモードにてSDKが正常に導入されているか�
 	android:value="true" />
 ```
  
-② アプリを実行してログを確認します。
+2, アプリを実行してログを確認します。
  
 ![Sdk Setting](images/setting/1-9-1.png)
   
-③ アプリで使用するアドネットワークの「**Result**」 の箇所の「** Adapter** 」、「** Activity** 」、「**MetaData** 」、「**Permission**」が全て** OK **になっていることをご確認ください。<br>
+3, アプリで使用するアドネットワークの「**Result**」 の箇所の「** Adapter** 」、「** Activity** 」、「**MetaData** 」、「**Permission**」が全て** OK **になっていることをご確認ください。<br>
  
 ![Sdk Setting](images/setting/1-9-2.png)
   
