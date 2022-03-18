@@ -28,8 +28,6 @@ SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3
   
 ## <a id="sdk-update-ios"></a> SDK アップデート (iOS)
 
-1, Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内で、ファイル名が「**ADF**」で始まるファイルを全て削除します。（ADFMovieReward.frameworkも削除します）
+1, Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内のアドフリくん関連のファイルを全て削除します。
 
-2, Unityプロジェクト内の**Assets/Plugins/iOS/adnetworks**ディレクトリ内のファイルを全て削除します。
-
-3, アドフリくん管理画面でダウンロードした**adfurikunSDK_Unity_moviereward_X_Y_Z.zip**に同梱されている**adfurikunPlugins_XYZ.unitypackage**を対象プロジェクトの親ディレクトリにコピーして実行します。
+2, アドフリくん管理画面で**adfurikunSDK_Unity_moviereward.zip**をダウンロードし、フォルダ内の**adfurikunPlugins.unitypackage**をダブルクリックしてUnityプロジェクトにimportします。
