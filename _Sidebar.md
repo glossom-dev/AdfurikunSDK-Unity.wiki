@@ -32,7 +32,6 @@
 - [[フリークエンシーキャップ]]
 - iOSその他
   - [[iOS実機確認]]
-  - [[iOSビルド設定自動化]]
   - [※【重要】iOS14対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について)
   - [[iOSアプリ申請時の注意点]]
   - [[iOSトラブルシューティング]]

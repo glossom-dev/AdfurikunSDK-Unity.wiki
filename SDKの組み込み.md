@@ -2,27 +2,19 @@
 
 1, アドフリくんを導入する既存のUnityプロジェクトを開きます。  
 
-2, アドフリくん管理画面 の「ダウンロード」タブから**adfurikunSDK_Unity_moviereward_X_Y_Z.zip**をダウンロードします。  
+2, アドフリくん管理画面 の「ダウンロード」タブから**adfurikunSDK_Unity_moviereward.zip**をダウンロードします。  
 
-3, ZIP解凍すると、[adfurikunPlugin_googlelib]ディレクトリと[adfurikunPlugin_nogooglelib]ディレクトリが作成されます。  
-
-4, unitypackageをダブルクリックしてUnityにSDKをインポートします。   
-
-- Google Play Services SDK を一緒にインポートしたい場合
-	- **adfurikunPlugin_googlelib**/AdfurikunPlugins_r[version].unitypackage  
-- Google Play services SDK を既に使っていてインポート不要な場合
-	- **adfurikunPlugin_nogooglelib**/AdfurikunPlugins_r[version].unitypackage  
+3, adfurikunPlugins.unitypackageをダブルクリックしてUnityにSDKをインポートします。   
 
 <span style="color:red;">＊アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
-[対応バージョン・要件](対応バージョン・要件)
+[対応バージョン・要件](対応バージョン・要件)<br>
+<span style="color:red;">＊アドフリくんUnity SDKは[External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity)を利用しています。利用しない組み込み方法をご希望の際は問い合わせお願いします。</span><br>
 
-![Sdk Setting](images/setting/1-1-1.png)
-
-5, 広告を表示するSceneにGame Objectを作成します
+4, 広告を表示するSceneにGame Objectを作成します。
 
 ![Sdk Setting](images/setting/1-1-2.png)
  
-6, 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
+5, 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
 
 広告タイプ | Script
 :--- | :---
@@ -34,7 +26,7 @@
 
 ![Sdk Setting](images/setting/1-1-2-2.png)
 
-7, config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
+6, config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
 
 ![Sdk Setting](images/setting/1-1-3.png) 
 
