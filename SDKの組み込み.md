@@ -9,7 +9,8 @@
 <span style="color:red;">＊アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
 [対応バージョン・要件](対応バージョン・要件)<br>
 <span style="color:red;">＊アドフリくんUnity SDKは[External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity)を利用しています。利用しない組み込み方法をご希望の際は問い合わせお願いします。</span><br>
-
+<span style="color:red;">＊External Dependency Managerを利用した、Android関連ライブラリを取得するために、AutoーResolutionを活性化する必要があります。</span><br>
+ - Assets -> External Dependency Manager -> Android Resolver -> Settings -> Enable Auto-Resolutionをチェック
 4, 広告を表示するSceneにGame Objectを作成します。
 
 ![Sdk Setting](images/setting/1-1-2.png)
