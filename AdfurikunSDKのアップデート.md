@@ -15,16 +15,14 @@ SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3
 1, 予め、対象プロジェクト  Assets/Plugins/Android にある**AndroidManifest.xml**バックアップを取っておきます。 (各アドネットワークのSDKは、更新前に削除して下さい )  
 <span style="color:red;">注意: AndroidManifest.xml unitypackage 読み込み時に上書きされます</span>  
  
-2, アドフリくん管理画面でダウンロードした**adfurikunSDK_Unity_moviereward_X_Y_Z.zip**に同梱されている**adfurikunPlugins_XYZ.unitypackage**を実行します。
+2, アドフリくん管理画面でダウンロードした**adfurikunSDK_Unity_moviereward.zip**に同梱されている**adfurikunPlugins.unitypackage**を実行します。
 
 <span style="color:red;">注意: アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
-[対応バージョン・要件](/requirements.md)
+<a href="対応バージョン・要件">対応バージョン・要件</a>
 
-3, 対象プロジェクトの  Assets/Plugins/Android ディレクトリで、古いversionの  adfurikunMovieRewardSDKvx.x.jar / adfurikunMovieRewardSDKvx.x.jar.meta を削除します。
+3, 対象プロジェクトの  Assets/Plugins/Android ディレクトリで、古いversionの  adfurikunMovieRewardSDKvx.x.aar / adfurikunMovieRewardSDKvx.x.aar.meta を削除します。
  
 4, バックアップしたAndroidManifest.xmlから、開発者様側が追記した箇所を、新しい方  AndroidManifest.xml に補完してください。
-  
-![Sdk Setting](images/setting/1-5-1.png)
   
 ## <a id="sdk-update-ios"></a> SDK アップデート (iOS)
 
