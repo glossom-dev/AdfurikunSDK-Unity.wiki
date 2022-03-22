@@ -1,15 +1,3 @@
-## アドフリくんSDK 2.xから3.xにアップデートする場合
-SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3.0.0からのファイル名が変わりました。
-
-そのため、Importされている2.xのファイルは一旦削除してからSDK 3.xを再度Importする必要があります。
-
-削除対象になるファイルは下記のようになります。
-
-/Assets/Plugins/Adfurikun/AdfurikunMovie*<br>
-/Assets/Plugins/Androidの中にあるアドフリくん関連ファイル<br>
-/Assets/Plugins/iOS/ADFMovie*<br>
-
-
 ## <a id="sdk-update-android"></a> SDK アップデート (Android)
 
 1, 予め、対象プロジェクト  Assets/Plugins/Android にある**AndroidManifest.xml**バックアップを取っておきます。 (各アドネットワークのSDKは、更新前に削除して下さい )  
@@ -29,3 +17,14 @@ SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3
 1, Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内のアドフリくん関連のファイルを全て削除します。
 
 2, アドフリくん管理画面で**adfurikunSDK_Unity_moviereward.zip**をダウンロードし、フォルダ内の**adfurikunPlugins.unitypackage**をダブルクリックしてUnityプロジェクトにimportします。
+
+## アドフリくんSDK 2.xから3.xにアップデートする場合
+SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3.0.0からのファイル名が変わりました。
+
+そのため、Importされている2.xのファイルは一旦削除してからSDK 3.xを再度Importする必要があります。
+
+削除対象になるファイルは下記のようになります。
+
+/Assets/Plugins/Adfurikun/AdfurikunMovie*<br>
+/Assets/Plugins/Androidの中にあるアドフリくん関連ファイル<br>
+/Assets/Plugins/iOS/ADFMovie*<br>
