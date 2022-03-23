@@ -18,6 +18,12 @@
 
 2, アドフリくん管理画面で**adfurikunSDK_Unity_moviereward.zip**をダウンロードし、フォルダ内の**adfurikunPlugins.unitypackage**をダブルクリックしてUnityプロジェクトにimportします。
 
+3, Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
+- 「Add use_frameworks! to Podfile」 チェックを外す
+- 「Always add the main target to Podfile」 チェックを外す
+
+![Sdk Setting](images/setting/1-1-1.png)
+
 ## アドフリくんSDK 2.xから3.xにアップデートする場合
 SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3.0.0からのファイル名が変わりました。
 
