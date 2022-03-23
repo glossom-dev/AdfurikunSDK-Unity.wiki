@@ -1,7 +1,7 @@
 ### AdfurikunSDK Unity について
 * [[更新履歴]]
   * [※【重要】iOS14対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について)
-    * [※ Android12対応について](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/Android12対応)
+  * [※ Android12対応について](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/Android12対応)
   * [[静止画広告SDKから動画広告SDKへの移行について]]
   * [[3.0.0での変更点]]
   * [[2.20.0での変更点]]
