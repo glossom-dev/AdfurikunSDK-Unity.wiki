@@ -1,4 +1,4 @@
-## Gradleビルド方式に変更(Android)
+## Gradleビルド方式導入について(Android)
 
 　<span style="color:red;">＊Unity 2019.3.1〜Unity 2019.3.6までbuild.gradleが反映できない問題があるので、Unity 2019.3.7以上を利用する必要があります。</span><br>
 　<span style="color:red;">＊Pangle SDK 3.4.1.1以上　または　MoPub SDK 5.16.0以上を導入する時、「com.android.tools.build:gradle」のバージョンを「3.4.0」→「3.4.3」に更新する必要があります。</span>

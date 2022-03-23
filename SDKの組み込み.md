@@ -1,24 +1,27 @@
 ## 1-1. SDK導入方法
 
+<span style="color:red;">＊アドフリくんUnity SDKは[External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity)を利用しています。利用しない組み込み方法をご希望の際は問い合わせお願いします。</span><br>
+
 1, アドフリくんを導入する既存のUnityプロジェクトを開きます。  
 
-2, アドフリくん管理画面 の「ダウンロード」タブから**adfurikunSDK_Unity_moviereward_X_Y_Z.zip**をダウンロードします。  
+2, アドフリくん管理画面 の「ダウンロード」タブから**adfurikunSDK_Unity_moviereward.zip**をダウンロードします。  
 
-3, ZIP解凍すると、[adfurikunPlugin_googlelib]ディレクトリと[adfurikunPlugin_nogooglelib]ディレクトリが作成されます。  
+3, adfurikunPlugins.unitypackageをダブルクリックしてUnityにSDKをインポートします。   
 
-4, unitypackageをダブルクリックしてUnityにSDKをインポートします。   
+4, OS毎に必要な設定を行います。
+- Androidの場合
+  - External Dependency Managerを利用した、Android関連ライブラリを取得するために、AutoーResolutionを活性化する必要があります。
+    - Assets -> External Dependency Manager -> Android Resolver -> Settings -> Enable Auto-Resolutionをチェック
+  - [注意] アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください
+    - [対応バージョン・要件](対応バージョン・要件)
+- iOSの場合
+  - Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
+    - 「Add use_frameworks! to Podfile」 チェックを外す
+    - 「Always add the main target to Podfile」 チェックを外す
+    
+    ![Sdk Setting](images/setting/1-1-1.png)
 
-- Google Play Services SDK を一緒にインポートしたい場合
-	- **adfurikunPlugin_googlelib**/AdfurikunPlugins_r[version].unitypackage  
-- Google Play services SDK を既に使っていてインポート不要な場合
-	- **adfurikunPlugin_nogooglelib**/AdfurikunPlugins_r[version].unitypackage  
-
-<span style="color:red;">＊アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
-[対応バージョン・要件](対応バージョン・要件)
-
-![Sdk Setting](images/setting/1-1-1.png)
-
-5, 広告を表示するSceneにGame Objectを作成します
+5, 広告を表示するSceneにGame Objectを作成します。
 
 ![Sdk Setting](images/setting/1-1-2.png)
  
