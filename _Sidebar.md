@@ -41,4 +41,5 @@
   - [[64Kを超えるメソット数に達した時の設定]]
   - [[Gradleビルド形式導入について]]
   - [[Androidトラブルシューティング]]
+  - [[GDPR関連設定方法]]
 - [FAQ](https://support.adfurikun.jp/hc/ja)

@@ -1,26 +1,18 @@
 # AdfurikunOptions
 
 ```C#
-public static void SetUserGender(AdfEnum.Gender gender)
+public static void SetHasUserConsent(bool hasUserConsent)
 ```
 パラメータ | 説明
 :--- | :---
-`ADFMovieOptions_Gender_Other ` | その他
-`ADFMovieOptions_Gender_Male ` | 男性
-`ADFMovieOptions_Gender_Female ` | 女性
+`true` | EU圏内のユーザが個人情報使用について同意している
+`false` | EU圏内のユーザが個人情報使用について同意してない
 
-アプリユーザーの性別を設定します。
-
----
-
-
-```C#
-public static void SetUserAge(int age)
-```
-
-アプリユーザーの年齢を設定します。
+EU圏内のみユーザの同意状況に合わせて関数を呼び出してください。
+アプリケーションを使うユーザがEU圏外の場合には、この関数を呼び出す必要はありません。
 
 ---
+
 
 ```C#
 public static void SetMovieSoundState(bool state)

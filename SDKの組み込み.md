@@ -15,6 +15,7 @@
   - [注意] アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください
     - [対応バージョン・要件](対応バージョン・要件)
 - iOSの場合
+  - [CocoaPods](https://cocoapods.org) 1.10.2バージョン以上が必要になります。
   - Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
     - 「Add use_frameworks! to Podfile」 チェックを外す
     - 「Always add the main target to Podfile」 チェックを外す
