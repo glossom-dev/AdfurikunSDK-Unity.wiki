@@ -31,6 +31,7 @@
 * [[サンプルアプリのビルド]]
 * [[AdfurikunSDKのアップデート]]
 * [[フリークエンシーキャップ]]
+* [[GDPR関連設定方法]]
 * iOSその他
   * [[iOS実機確認]]
   * [※【重要】iOS14対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について)
@@ -41,6 +42,5 @@
   * [[64Kを超えるメソット数に達した時の設定]]
   * [[Gradleビルド形式導入について]]
   * [[Androidトラブルシューティング]]
-  * [[GDPR関連設定方法]]
 
 ### [FAQ](https://support.adfurikun.jp/hc/ja)
