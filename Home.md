@@ -37,10 +37,12 @@
   * [※【重要】iOS14対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について)
   * [[iOSアプリ申請時の注意点]]
   * [[iOSトラブルシューティング]]
+  *   [アドネットワークSDKの更新内容](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アドネットワークSDKの更新内容)
 * Androidその他
   * [[Android実機確認]]
   * [[64Kを超えるメソット数に達した時の設定]]
   * [[Gradleビルド形式導入について]]
   * [[Androidトラブルシューティング]]
+  * [アドネットワークSDKの更新内容](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドネットワークSDKの更新内容)
 
 ### [FAQ](https://support.adfurikun.jp/hc/ja)
