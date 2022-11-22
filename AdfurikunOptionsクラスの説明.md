@@ -47,4 +47,5 @@ public static void SetRegion(AdfurikunOptionsRegion region)
 public static void SetTestMode(bool mode)
 ```
 
-広告をテストモードで配信するかを設定します。アプリをリリースする時はfalseにして下さい。
+広告をテストモードで配信するかを設定します。アプリをリリースする時はfalseにして下さい。<br>
+アドネットワークによって動作が異なります。詳細は<a href="https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/テストモード#テストモードで可能な機能">iOS</a>、<a href="https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/テストモード#テストモードで可能な機能">Android</a>のドキュメントを参照ください。
