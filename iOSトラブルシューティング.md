@@ -26,7 +26,7 @@ Xcodeプロジェクトの TARGETS「Unity-iPhone」→「Build Phases」→「C
 もし日本のユーザーを想定したアプリに於いて、iOS11で広告が表示されない事象が発生した場合は、
 App Storeに登録されているアプリの言語が「英語」のみになっていないかご確認ください。
 
-## 詳細なログを出力する方法
+## 実行時の詳細なログを出力する方法
 
 お手数ですが、アドフリくん内部のファイルを修正頂く必要があります。
 
@@ -85,3 +85,13 @@ void ADFCPPMovieReward::initializeWithAppID(const char* appID, const char* plugi
         }
     }
 ```
+
+## Unityビルド時の詳細なログを出力する方法
+
+Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settingsを開き、Verbose Loggingチェックを入れます。
+
+![Localization](images/setting/verbose_logging_ios.png)
+
+UnityでiOS向きにビルドをすると、Consoleにログが出力されます。
+
+![Localization](images/setting/console_log.png)
