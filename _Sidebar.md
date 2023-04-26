@@ -37,7 +37,7 @@
 - [[フリークエンシーキャップ]]
 - [[GDPR関連設定方法]]
 - iOSその他
-  - [[アドネットワークFyber導入方法]]
+  - [[アドネットワークFyber導入方法]]
   - [[iOS実機確認]]
   - [※【重要】iOS14対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14対応について)
   - [[iOSアプリ申請時の注意点]]
