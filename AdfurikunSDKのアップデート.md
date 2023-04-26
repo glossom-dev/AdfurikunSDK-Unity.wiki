@@ -1,36 +1,106 @@
-## <a id="sdk-update-android"></a> SDK アップデート (Android)
+## iOS, Android SDK及びアドネットワークSDK 更新方法
 
-1, 予め、対象プロジェクト  Assets/Plugins/Android にある**AndroidManifest.xml**バックアップを取っておきます。 (各アドネットワークのSDKは、更新前に削除して下さい )  
-<span style="color:red;">注意: AndroidManifest.xml unitypackage 読み込み時に上書きされます</span>  
- 
-2, アドフリくん管理画面でダウンロードした**adfurikunSDK_Unity_moviereward.zip**に同梱されている**adfurikunPlugins.unitypackage**を実行します。
-
-<span style="color:red;">注意: アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
-<a href="対応バージョン・要件">対応バージョン・要件</a>
-
-3, 対象プロジェクトの  Assets/Plugins/Android ディレクトリで、古いversionの  adfurikunMovieRewardSDKvx.x.aar / adfurikunMovieRewardSDKvx.x.aar.meta を削除します。
- 
-4, バックアップしたAndroidManifest.xmlから、開発者様側が追記した箇所を、新しい方  AndroidManifest.xml に補完してください。
+Adfurikun Unity Plugin SDK 3.16.0からはMaven及びCocoaPods経由でSDK導入が可能になりました。そのため本アドフリくんUnity SDKの更新が無い場合でも、アドフリくんiOS・Android SDKを更新する事が出来ます。<br>
+iOS, Android SDKの更新履歴は以下から確認出来ます。
+- iOS
+  - https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/更新履歴
+- Android
+  - https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/更新履歴
   
-## <a id="sdk-update-ios"></a> SDK アップデート (iOS)
+SDKバージョン情報は **Assets/Editor/AdfurikunDependencies.xml** に記載されています。以下の更新方法を参考に更新をお願いします。
 
-1, Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内のアドフリくん関連のファイルを全て削除します。
+### 更新方法
+- 以下リンク先にバージョン毎のAdfurikunDependencies.xmlを公開しております。導入するバージョンのAdfurikunDependencies.xmlの内容を既存の内容と置き換える事で更新出来ます。<br>
+  - https://github.com/glossom-dev/AdfurikunSDK-Unity/tags
 
-2, アドフリくん管理画面で**adfurikunSDK_Unity_moviereward.zip**をダウンロードし、フォルダ内の**adfurikunPlugins.unitypackage**をダブルクリックしてUnityプロジェクトにimportします。
+### AdfurikunDependencies.xmlの内容について
 
-3, Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
-- 「Add use_frameworks! to Podfile」 チェックを外す
-- 「Always add the main target to Podfile」 チェックを外す
+#### Android
 
-![Sdk Setting](images/setting/1-1-1.png)
+Android関連の情報はMaven形式で書かれています。
 
-## アドフリくんSDK 2.xから3.xにアップデートする場合
-SDKコードがJavaScriptからC#に変わったため、アドフリくんSDK 3.0.0からのファイル名が変わりました。
+```
+    <!-- AdfurikunSdk -->
+    <androidPackage spec="jp.adfully:adfurikunsdk:3.18.0"/>
+    <!-- AndroidXライブラリ -->
+    <androidPackage spec="androidx.annotation:annotation:1.3.0"/>
+    <androidPackage spec="androidx.appcompat:appcompat:1.3.1"/>
+    <androidPackage spec="androidx.legacy:legacy-support-v4:1.0.0"/>
+    <androidPackage spec="androidx.constraintlayout:constraintlayout:2.1.0"/>
+    <!-- GoogleServiceAds -->
+    <androidPackage spec="com.google.android.gms:play-services-ads:21.3.0"/>
+    <!-- MultiDex -->
+    <androidPackage spec="androidx.multidex:multidex:2.0.1"/>
+    <!-- Kotlin -->
+    <androidPackage spec="org.jetbrains.kotlin:kotlin-stdlib:1.6.0"/>
+    <!-- 各アドネットワーク追記 -->
+    <androidPackage spec="com.adcolony:sdk:4.8.0"/>                             <!-- AdColony -->
+    <androidPackage spec="com.applovin:applovin-sdk:11.8.2"/>                   <!-- AppLovin -->
+    <androidPackage spec="com.unity3d.ads:unity-ads:4.6.1"/>                    <!-- UnityAds -->
+    <androidPackage spec="com.amoad:amoad-sdk:5.2.18"/>                         <!-- Afio -->
+    <androidPackage spec="com.maio:android-sdk:1.1.16@aar"/>                    <!-- Maio -->
+    <androidPackage spec="com.tapjoy:tapjoy-android-sdk:12.11.1@aar"/>          <!-- Tapjoy -->
+    <androidPackage spec="com.vungle:publisher-sdk-android:6.12.1"/>            <!-- Vungle -->
+    <androidPackage spec="net.nend.android:nend-sdk:9.0.0"/>                    <!-- Nend -->
+    <androidPackage spec="com.linecorp.adsnetwork:fivead:2.5.20221226@aar"/>    <!-- Five -->
+    <androidPackage spec="com.pangle.global:ads-sdk:4.5.1.0"/>                  <!-- Pangle -->
+    <androidPackage spec="com.ironsource.sdk:mediationsdk:7.3.0"/>              <!-- IronSource -->
+    <androidPackage spec="com.mbridge.msdk.oversea:reward:16.4.11"/>            <!-- Mintegral Reward -->
+    <androidPackage spec="com.mbridge.msdk.oversea:newinterstitial:16.4.11"/>   <!-- Mintegral Interstitial -->
+    <androidPackage spec="com.mbridge.msdk.oversea:mbnativeadvanced:16.4.11"/>  <!-- Mintegral NativeAd -->
+    <androidPackage spec="com.mbridge.msdk.oversea:mbbanner:16.4.11"/>          <!-- Mintegral Banner -->
+    <androidPackage spec="com.mbridge.msdk.oversea:mbsplash:16.4.11"/>          <!-- Mintegral AppOpenAd -->
+    <androidPackage spec="net.zucks:zucks-ad-network-sdk:6.0.0"/>               <!-- Zucks -->
+    <androidPackage spec="com.fyber:marketplace-sdk:8.2.2"/>                    <!-- Fyber -->
+```
+Postfixのバージョン情報を修正することで更新ができます。また、導入予定がないアドネットワークについては削除することで除外処理ができます。    
 
-そのため、Importされている2.xのファイルは一旦削除してからSDK 3.xを再度Importする必要があります。
+#### iOS
 
-削除対象になるファイルは下記のようになります。
+iOS関連のSDKはCocoaPods経由で導入しています。
 
-/Assets/Plugins/Adfurikun/AdfurikunMovie*<br>
-/Assets/Plugins/Androidの中にあるアドフリくん関連ファイル<br>
-/Assets/Plugins/iOS/ADFMovie*<br>
+```
+    <iosPod name="AdfurikunSDK-iOS/AppLovin" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/UnityAds" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/AdColony" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Maio" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Tapjoy" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Vungle" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Five" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/NendAd" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Pangle" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/AdMob" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/ironSource" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Mintegral" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Zucks" minTargetSdk="11.0" version="3.18.0.1"/>
+```
+version Propertyを修正することで更新ができます。また、androidと同様で導入予定がないアドネットワークに対しては削除することができます。
+
+<br>
+
+## Adfurikun Unity SDKの更新方法
+### <a id="sdk-update-android"></a> SDK アップデート (Android)
+
+ 1, 予め、対象プロジェクト  Assets/Plugins/Android にある**AndroidManifest.xml**バックアップを取っておきます。 (各アドネットワークのSDKは、更新前に削除して下さい )  
+ <span style="color:red;">注意: AndroidManifest.xml unitypackage 読み込み時に上書きされます</span>  
+
+ 2, アドフリくん管理画面でダウンロードした**adfurikunSDK_Unity_moviereward.zip**に同梱されている**adfurikunPlugins.unitypackage**を実行します。
+
+ <span style="color:red;">注意: アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
+ <a href="対応バージョン・要件">対応バージョン・要件</a>
+
+ 3, 対象プロジェクトの  Assets/Plugins/Android ディレクトリで、古いversionの  adfurikunMovieRewardSDKvx.x.aar / adfurikunMovieRewardSDKvx.x.aar.meta を削除します。
+
+ 4, バックアップしたAndroidManifest.xmlから、開発者様側が追記した箇所を、新しい方  AndroidManifest.xml に補完してください。
+
+ ### <a id="sdk-update-ios"></a> SDK アップデート (iOS)
+
+ 1, Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内のアドフリくん関連のファイルを全て削除します。
+
+ 2, アドフリくん管理画面で**adfurikunSDK_Unity_moviereward.zip**をダウンロードし、フォルダ内の**adfurikunPlugins.unitypackage**をダブルクリックしてUnityプロジェクトにimportします。
+
+ 3, Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
+ - 「Add use_frameworks! to Podfile」 チェックを外す
+ - 「Always add the main target to Podfile」 チェックを外す
+
+ ![Sdk Setting](images/setting/1-1-1.png)
