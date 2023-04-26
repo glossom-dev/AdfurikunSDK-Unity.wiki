@@ -1,12 +1,17 @@
 ## iOS, Android SDK及びアドネットワークSDK 更新方法
 
-Adfurikun Unity Plugin SDK 3.16.0からはMaven及びCocoaPods経由でSDK導入が可能になりました。そのためSDKの更新も導入予定のバージョン情報を指定することで更新ができます。
-
-バージョン情報は **Assets/Editor/AdfurikunDependencies.xml** に記載されています。
+Adfurikun Unity Plugin SDK 3.16.0からはMaven及びCocoaPods経由でSDK導入が可能になりました。そのため本アドフリくんUnity SDKの更新が無い場合でも、アドフリくんiOS・Android SDKを更新する事が出来ます。<br>
+iOS, Android SDKの更新履歴は以下から確認出来ます。
+- iOS
+  - https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/更新履歴
+- Android
+  - https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/更新履歴
+  
+SDKバージョン情報は **Assets/Editor/AdfurikunDependencies.xml** に記載されています。以下の更新方法を参考に更新をお願いします。
 
 ### 更新方法
-以下から導入するバージョンのAdfurikunDependencies.xmlの内容を、既存のAdfurikunDependencies.xmlと置き換える事で更新出来ます。<br>
-https://github.com/glossom-dev/AdfurikunSDK-Unity/tags
+- 以下リンク先にバージョン毎のAdfurikunDependencies.xmlを公開しております。導入するバージョンのAdfurikunDependencies.xmlの内容を既存の内容と置き換える事で更新出来ます。<br>
+  - https://github.com/glossom-dev/AdfurikunSDK-Unity/tags
 
 ### AdfurikunDependencies.xmlの内容について
 
@@ -71,7 +76,7 @@ iOS関連のSDKはCocoaPods経由で導入しています。
 ```
 version Propertyを修正することで更新ができます。また、androidと同様で導入予定がないアドネットワークに対しては削除することができます。
 
-
+<br>
 
 ## Adfurikun Unity SDKの更新方法
 ### <a id="sdk-update-android"></a> SDK アップデート (Android)
