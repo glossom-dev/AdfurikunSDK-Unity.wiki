@@ -15,18 +15,38 @@ https://github.com/glossom-dev/AdfurikunSDK-Unity/tags
 Android関連の情報はMaven形式で書かれています。
 
 ```
+    <!-- AdfurikunSdk -->
+    <androidPackage spec="jp.adfully:adfurikunsdk:3.18.0"/>
+    <!-- AndroidXライブラリ -->
+    <androidPackage spec="androidx.annotation:annotation:1.3.0"/>
+    <androidPackage spec="androidx.appcompat:appcompat:1.3.1"/>
+    <androidPackage spec="androidx.legacy:legacy-support-v4:1.0.0"/>
+    <androidPackage spec="androidx.constraintlayout:constraintlayout:2.1.0"/>
+    <!-- GoogleServiceAds -->
+    <androidPackage spec="com.google.android.gms:play-services-ads:21.3.0"/>
+    <!-- MultiDex -->
+    <androidPackage spec="androidx.multidex:multidex:2.0.1"/>
+    <!-- Kotlin -->
+    <androidPackage spec="org.jetbrains.kotlin:kotlin-stdlib:1.6.0"/>
     <!-- 各アドネットワーク追記 -->
     <androidPackage spec="com.adcolony:sdk:4.8.0"/>                             <!-- AdColony -->
-    <androidPackage spec="com.applovin:applovin-sdk:11.4.4"/>                   <!-- AppLovin -->
-    <androidPackage spec="com.unity3d.ads:unity-ads:4.3.0"/>                    <!-- UnityAds -->
+    <androidPackage spec="com.applovin:applovin-sdk:11.8.2"/>                   <!-- AppLovin -->
+    <androidPackage spec="com.unity3d.ads:unity-ads:4.6.1"/>                    <!-- UnityAds -->
     <androidPackage spec="com.amoad:amoad-sdk:5.2.18"/>                         <!-- Afio -->
     <androidPackage spec="com.maio:android-sdk:1.1.16@aar"/>                    <!-- Maio -->
-    <androidPackage spec="com.tapjoy:tapjoy-android-sdk:12.10.0@aar"/>          <!-- Tapjoy -->
-    <androidPackage spec="com.vungle:publisher-sdk-android:6.12.0"/>            <!-- Vungle -->
-    <androidPackage spec="net.nend.android:nend-sdk:8.2.0"/>                    <!-- Nend -->
-    <androidPackage spec="com.linecorp.adsnetwork:fivead:2.4.20220617@aar"/>    <!-- Five -->
-    <androidPackage spec="com.pangle.global:ads-sdk:4.3.0.8"/>                  <!-- Pangle -->
-    <androidPackage spec="com.ironsource.sdk:mediationsdk:7.2.4"/>              <!-- IronSource -->
+    <androidPackage spec="com.tapjoy:tapjoy-android-sdk:12.11.1@aar"/>          <!-- Tapjoy -->
+    <androidPackage spec="com.vungle:publisher-sdk-android:6.12.1"/>            <!-- Vungle -->
+    <androidPackage spec="net.nend.android:nend-sdk:9.0.0"/>                    <!-- Nend -->
+    <androidPackage spec="com.linecorp.adsnetwork:fivead:2.5.20221226@aar"/>    <!-- Five -->
+    <androidPackage spec="com.pangle.global:ads-sdk:4.5.1.0"/>                  <!-- Pangle -->
+    <androidPackage spec="com.ironsource.sdk:mediationsdk:7.3.0"/>              <!-- IronSource -->
+    <androidPackage spec="com.mbridge.msdk.oversea:reward:16.4.11"/>            <!-- Mintegral Reward -->
+    <androidPackage spec="com.mbridge.msdk.oversea:newinterstitial:16.4.11"/>   <!-- Mintegral Interstitial -->
+    <androidPackage spec="com.mbridge.msdk.oversea:mbnativeadvanced:16.4.11"/>  <!-- Mintegral NativeAd -->
+    <androidPackage spec="com.mbridge.msdk.oversea:mbbanner:16.4.11"/>          <!-- Mintegral Banner -->
+    <androidPackage spec="com.mbridge.msdk.oversea:mbsplash:16.4.11"/>          <!-- Mintegral AppOpenAd -->
+    <androidPackage spec="net.zucks:zucks-ad-network-sdk:6.0.0"/>               <!-- Zucks -->
+    <androidPackage spec="com.fyber:marketplace-sdk:8.2.2"/>                    <!-- Fyber -->
 ```
 Postfixのバージョン情報を修正することで更新ができます。また、導入予定がないアドネットワークについては削除することで除外処理ができます。    
 
@@ -35,18 +55,19 @@ Postfixのバージョン情報を修正することで更新ができます。�
 iOS関連のSDKはCocoaPods経由で導入しています。
 
 ```
-    <iosPod name="AdfurikunSDK-iOS/AppLovin" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/UnityAds" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/AdColony" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/Maio" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/Tapjoy" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/Vungle" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/Five" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/NendAd" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/FAN" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/Pangle" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/AdMob" minTargetSdk="10.0" version="3.15.0"/>
-    <iosPod name="AdfurikunSDK-iOS/IronSource" minTargetSdk="10.0" version="3.15.0"/>
+    <iosPod name="AdfurikunSDK-iOS/AppLovin" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/UnityAds" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/AdColony" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Maio" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Tapjoy" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Vungle" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Five" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/NendAd" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Pangle" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/AdMob" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/ironSource" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Mintegral" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Zucks" minTargetSdk="11.0" version="3.18.0.1"/>
 ```
 version Propertyを修正することで更新ができます。また、androidと同様で導入予定がないアドネットワークに対しては削除することができます。
 
