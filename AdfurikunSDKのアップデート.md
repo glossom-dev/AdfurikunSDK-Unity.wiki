@@ -1,21 +1,73 @@
-## iOS, Android SDK及びアドネットワークSDK 更新方法
+## Adfurikun Unity SDKの更新方法
 
-Adfurikun Unity Plugin SDK 3.16.0からはMaven及びCocoaPods経由でSDK導入が可能になりました。そのため本アドフリくんUnity SDKの更新が無い場合でも、アドフリくんiOS・Android SDKを更新する事が出来ます。<br>
-iOS, Android SDKの更新履歴は以下から確認出来ます。
-- iOS
-  - https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/更新履歴
-- Android
-  - https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/更新履歴
-  
-SDKバージョン情報は **Assets/Editor/AdfurikunDependencies.xml** に記載されています。以下の更新方法を参考に更新をお願いします。
+### 前提
+- アドフリくん管理画面の[SDKダウンロードページ](https://adfurikun.jp/adfurikun/download)に、新しいUnity SDKバージョンが公開されている場合、以下手順に従って更新して下さい。
+
+### <a id="sdk-update-android"></a> SDK アップデート (Android)
+
+ 1, 予め、対象プロジェクト  Assets/Plugins/Android にある**AndroidManifest.xml**バックアップを取っておきます。 (各アドネットワークのSDKは、更新前に削除して下さい )  
+ <span style="color:red;">注意: AndroidManifest.xml unitypackage 読み込み時に上書きされます</span>  
+
+ 2, アドフリくん管理画面でダウンロードした**adfurikunSDK_Unity_moviereward.zip**に同梱されている**adfurikunPlugins.unitypackage**を実行します。
+
+ <span style="color:red;">注意: アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
+ <a href="対応バージョン・要件">対応バージョン・要件</a>
+
+ 3, 対象プロジェクトの  Assets/Plugins/Android ディレクトリで、古いversionの  adfurikunMovieRewardSDKvx.x.aar / adfurikunMovieRewardSDKvx.x.aar.meta を削除します。
+
+ 4, バックアップしたAndroidManifest.xmlから、開発者様側が追記した箇所を、新しい方  AndroidManifest.xml に補完してください。
+
+ ### <a id="sdk-update-ios"></a> SDK アップデート (iOS)
+
+ 1, Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内のアドフリくん関連のファイルを全て削除します。
+
+ 2, アドフリくん管理画面で**adfurikunSDK_Unity_moviereward.zip**をダウンロードし、フォルダ内の**adfurikunPlugins.unitypackage**をダブルクリックしてUnityプロジェクトにimportします。
+
+ 3, Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
+ - 「Add use_frameworks! to Podfile」 チェックを外す
+ - 「Always add the main target to Podfile」 チェックを外す
+
+ ![Sdk Setting](images/setting/1-1-1.png)
+
+## Adfurikun iOS/Android SDK及びアドネットワークSDK 更新方法
+
+### 前提
+Adfurikun Unity SDKは、内部処理にAdfurikun iOS/Android SDKを使っています。[External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity)を利用してiOS/Android SDKを導入しています。
+アドフリくん管理画面の[SDKダウンロードページ](https://adfurikun.jp/adfurikun/download)に新しいバージョンが更新されていない場合でも、[Adfurikun Unity SDK github](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)に新しいバージョン(タグ)が公開されている場合は以下手順に従ってAdfurikun iOS/Android SDK及びアドネットワークSDKを更新する事が出来ます。
 
 ### 更新方法
-- 以下リンク先にバージョン毎のAdfurikunDependencies.xmlを公開しております。導入するバージョンのAdfurikunDependencies.xmlの内容を既存の内容と置き換える事で更新出来ます。<br>
+- 以下githubリポジトリにバージョン毎の「AdfurikunDependencies.xml」ファイルを公開しております。導入するバージョンの「AdfurikunDependencies.xml」ファイルを既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替える事でiOS/Android SDK及びアドネットワークSDKを更新出来ます。<br>
   - https://github.com/glossom-dev/AdfurikunSDK-Unity/tags
 
-### AdfurikunDependencies.xmlの内容について
+### 補足
 
-#### Android
+#### AdfurikunDependencies.xmlの内容について
+
+「AdfurikunDependencies.xml」ファイルにiOS/ Androidそれぞれ導入するAdfurikun iOS/Android SDK及びアドネットワークSDKバージョンの記載があります。この「AdfurikunDependencies.xml」ファイルを修正する事でSDKの更新を行うことが出来ます。<br>
+iOS/AndroidそれぞれのSDKバージョン記載部分は以下のようになっています。
+
+##### iOS
+
+iOS関連のSDKはCocoaPods経由で導入しています。
+
+```
+    <iosPod name="AdfurikunSDK-iOS/AppLovin" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/UnityAds" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/AdColony" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Maio" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Tapjoy" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Vungle" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Five" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/NendAd" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Pangle" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/AdMob" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/ironSource" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Mintegral" minTargetSdk="11.0" version="3.18.0.1"/>
+    <iosPod name="AdfurikunSDK-iOS/Zucks" minTargetSdk="11.0" version="3.18.0.1"/>
+```
+version Propertyを修正することで更新ができます。また、導入予定がないアドネットワークに対しては削除することができます。
+
+##### Android
 
 Android関連の情報はMaven形式で書かれています。
 
@@ -55,52 +107,11 @@ Android関連の情報はMaven形式で書かれています。
 ```
 Postfixのバージョン情報を修正することで更新ができます。また、導入予定がないアドネットワークについては削除することで除外処理ができます。    
 
-#### iOS
-
-iOS関連のSDKはCocoaPods経由で導入しています。
-
-```
-    <iosPod name="AdfurikunSDK-iOS/AppLovin" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/UnityAds" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/AdColony" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/Maio" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/Tapjoy" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/Vungle" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/Five" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/NendAd" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/Pangle" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/AdMob" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/ironSource" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/Mintegral" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/Zucks" minTargetSdk="11.0" version="3.18.0.1"/>
-```
-version Propertyを修正することで更新ができます。また、androidと同様で導入予定がないアドネットワークに対しては削除することができます。
-
 <br>
 
-## Adfurikun Unity SDKの更新方法
-### <a id="sdk-update-android"></a> SDK アップデート (Android)
-
- 1, 予め、対象プロジェクト  Assets/Plugins/Android にある**AndroidManifest.xml**バックアップを取っておきます。 (各アドネットワークのSDKは、更新前に削除して下さい )  
- <span style="color:red;">注意: AndroidManifest.xml unitypackage 読み込み時に上書きされます</span>  
-
- 2, アドフリくん管理画面でダウンロードした**adfurikunSDK_Unity_moviereward.zip**に同梱されている**adfurikunPlugins.unitypackage**を実行します。
-
- <span style="color:red;">注意: アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください</span><br>
- <a href="対応バージョン・要件">対応バージョン・要件</a>
-
- 3, 対象プロジェクトの  Assets/Plugins/Android ディレクトリで、古いversionの  adfurikunMovieRewardSDKvx.x.aar / adfurikunMovieRewardSDKvx.x.aar.meta を削除します。
-
- 4, バックアップしたAndroidManifest.xmlから、開発者様側が追記した箇所を、新しい方  AndroidManifest.xml に補完してください。
-
- ### <a id="sdk-update-ios"></a> SDK アップデート (iOS)
-
- 1, Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内のアドフリくん関連のファイルを全て削除します。
-
- 2, アドフリくん管理画面で**adfurikunSDK_Unity_moviereward.zip**をダウンロードし、フォルダ内の**adfurikunPlugins.unitypackage**をダブルクリックしてUnityプロジェクトにimportします。
-
- 3, Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
- - 「Add use_frameworks! to Podfile」 チェックを外す
- - 「Always add the main target to Podfile」 チェックを外す
-
- ![Sdk Setting](images/setting/1-1-1.png)
+#### Adfurikun iOS, Android SDKの更新履歴
+iOS/Android SDKの更新履歴は以下から確認出来ます。
+- iOS
+  - https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/更新履歴
+- Android
+  - https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/更新履歴
