@@ -41,6 +41,7 @@ App Storeに登録されているアプリの言語が「英語」のみにな�
 |ネイティブ| Assets/Plugin/iOS/ADFCPPNativeAd.mm |
 |レクタングル| Assets/Plugin/iOS/ADFCPPRectagnle.mm |
 |モバイルバナー| Assets/Plugin/iOS/ADFCPPBanner.mm |
+|アプリ起動時広告| Assets/Plugin/iOS/ADFCPPAppOpenAd.mm |
 
 ### 修正方法
 
