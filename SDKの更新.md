@@ -43,7 +43,7 @@ Adfurikun Unity SDKは、内部処理にアドフリくん iOS/Android SDKを使
 
 #### AdfurikunDependencies.xmlの内容について
 
-「AdfurikunDependencies.xml」ファイルにiOS/ Androidそれぞれ導入するAdfurikun iOS/Android SDK及びアドネットワークSDKバージョンの記載があります。この「AdfurikunDependencies.xml」ファイルを修正する事でSDKの更新を行うことが出来ます。<br>
+「AdfurikunDependencies.xml」ファイルにiOS/ Androidそれぞれ導入するアドフリくん iOS/Android SDK及びアドネットワークSDKバージョンの記載があります。この「AdfurikunDependencies.xml」ファイルを修正する事でSDKの更新を行うことが出来ます。<br>
 iOS/AndroidそれぞれのSDKバージョン記載部分は以下のようになっています。
 
 ##### iOS
@@ -105,9 +105,7 @@ Android関連の情報はMaven形式で書かれています。
     <androidPackage spec="net.zucks:zucks-ad-network-sdk:6.0.0"/>               <!-- Zucks -->
     <androidPackage spec="com.fyber:marketplace-sdk:8.2.2"/>                    <!-- Fyber -->
 ```
-Postfixのバージョン情報を修正することで更新ができます。また、導入予定がないアドネットワークについては削除することで除外処理ができます。    
-
-<br>
+Postfixのバージョン情報を修正することで更新ができます。また、導入予定がないアドネットワークについては削除することで除外処理ができます。
 
 #### アドフリくん iOS, Android SDKの更新履歴
 iOS/Android SDKの更新履歴は以下から確認出来ます。
