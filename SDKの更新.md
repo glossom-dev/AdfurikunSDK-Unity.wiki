@@ -1,9 +1,9 @@
-## Adfurikun Unity SDKの更新方法
+## アドフリくん Unity SDKの更新方法
 
 ### 前提
 - アドフリくん管理画面の[SDKダウンロードページ](https://adfurikun.jp/adfurikun/download)に、新しいUnity SDKバージョンが公開されている場合、以下手順に従って更新して下さい。
 
-### <a id="sdk-update-android"></a> SDK アップデート (Android)
+### <a id="sdk-update-android"></a> SDK更新 (Android)
 
  1, 予め、対象プロジェクト  Assets/Plugins/Android にある**AndroidManifest.xml**バックアップを取っておきます。 (各アドネットワークのSDKは、更新前に削除して下さい )  
  <span style="color:red;">注意: AndroidManifest.xml unitypackage 読み込み時に上書きされます</span>  
@@ -17,7 +17,7 @@
 
  4, バックアップしたAndroidManifest.xmlから、開発者様側が追記した箇所を、新しい方  AndroidManifest.xml に補完してください。
 
- ### <a id="sdk-update-ios"></a> SDK アップデート (iOS)
+ ### <a id="sdk-update-ios"></a> SDKの更新 (iOS)
 
  1, Unityプロジェクト内の**Assets/Plugins/iOS**ディレクトリ内のアドフリくん関連のファイルを全て削除します。
 
@@ -29,15 +29,15 @@
 
  ![Sdk Setting](images/setting/1-1-1.png)
 
-## Adfurikun iOS/Android SDK及びアドネットワークSDK 更新方法
+## アドフリくん iOS・Android SDK及びアドネットワークSDK 更新方法
 
 ### 前提
-Adfurikun Unity SDKは、内部処理にAdfurikun iOS/Android SDKを使っています。[External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity)を利用してiOS/Android SDKを導入しています。
-アドフリくん管理画面の[SDKダウンロードページ](https://adfurikun.jp/adfurikun/download)に新しいバージョンが更新されていない場合でも、[Adfurikun Unity SDK github](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)に新しいバージョン(タグ)が公開されている場合は以下手順に従ってAdfurikun iOS/Android SDK及びアドネットワークSDKを更新する事が出来ます。
+Adfurikun Unity SDKは、内部処理にアドフリくん iOS/Android SDKを使っています。[External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity)を利用してiOS/Android SDKを導入しています。
+アドフリくん管理画面の[SDKダウンロードページ](https://adfurikun.jp/adfurikun/download)に新しいバージョンが更新されていない場合でも、[Adfurikun Unity SDK github](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)に新しいバージョン(タグ)が公開されている場合は以下手順に従ってアドフリくん iOS/Android SDK及びアドネットワークSDKを更新する事が出来ます。
 
 ### 更新方法
-- 以下githubリポジトリにバージョン毎の「AdfurikunDependencies.xml」ファイルを公開しております。導入するバージョンの「AdfurikunDependencies.xml」ファイルを既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替える事でiOS/Android SDK及びアドネットワークSDKを更新出来ます。<br>
-  - https://github.com/glossom-dev/AdfurikunSDK-Unity/tags
+- 以下GitHubリポジトリにバージョン毎の「AdfurikunDependencies.xml」ファイルを公開しております。導入するバージョンの「AdfurikunDependencies.xml」ファイルを既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替える事でiOS/Android SDK及びアドネットワークSDKを更新出来ます。<br>
+  - [AdfurikunDependencies.xmlファイルのLink](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)
 
 ### 補足
 
@@ -109,9 +109,7 @@ Postfixのバージョン情報を修正することで更新ができます。�
 
 <br>
 
-#### Adfurikun iOS, Android SDKの更新履歴
+#### アドフリくん iOS, Android SDKの更新履歴
 iOS/Android SDKの更新履歴は以下から確認出来ます。
-- iOS
-  - https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/更新履歴
-- Android
-  - https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/更新履歴
+- [iOS SDKの更新履歴](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/更新履歴)
+- [Android SDKの更新履歴](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/更新履歴)
