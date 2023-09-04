@@ -3,8 +3,8 @@
 
 ### SDKの導入及び更新
 * [[対応バージョン・要件]]
-* [[SDKの導入]]
 * [[サポートする広告種類]]
+* [[SDKの導入]]
 * [[SDKの更新]]
 * [[サンプルアプリのビルド]]
 
@@ -34,13 +34,11 @@
 * [[フリークエンシーキャップ]]
 * iOS
   * [[アドネットワークFyber導入方法]]
-  * [[iOS実機確認]]
   * [iOS14以降の対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14以降の対応について)
   * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
   * [[iOSトラブルシューティング]]
 * Android
   * [※ Android12対応について](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/Android12対応)
-  * [[Android実機確認]]
   * [[64Kを超えるメソット数に達した時の設定]]
   * [[Gradleビルド形式導入について]]
   * [[Androidトラブルシューティング]]
