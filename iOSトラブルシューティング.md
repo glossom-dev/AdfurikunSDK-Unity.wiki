@@ -6,7 +6,7 @@ Xcodeプロジェクトの TARGETS「Unity-iPhone」→「Build Phases」→「C
 
 ![Localization](images/setting/ios_admob_native.png)
 
-## bit codeについてのビルドエラーについて
+## bit codeのビルドエラーについて
 以下のようなbit codeについてのビルドエラーが出力される場合は、XcodeのTARGETSから、「Unity-iPhone」と「UnityFramework」のBuild Settings内の「Enable Bitcode」をNOに設定して下さい。
 
 ```
