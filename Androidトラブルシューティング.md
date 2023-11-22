@@ -1,5 +1,27 @@
 ## その他 (Android)
 
+### Fiveでクラッシュする場合
+
+Fiveバージョン「20230215」「20230607」を導入している場合は、以下の内容のクラッシュが発生する恐れがあります。<br>
+
+```
+java.lang.AbstractMethodError: abstract method "void androidx.lifecycle.DefaultLifecycleObserver.onCreate(androidx.lifecycle.LifecycleOwner)"
+```
+
+上記のクラッシュが発生する場合は、Fiveのバージョンを「20221226」に変更する必要があります。<br>
+変更方法は「Assets/Editor/AdfurikunDependencies.xml」ファイルのAndroidのFiveを導入する以下の行を、
+
+```
+    <androidPackage spec="com.linecorp.adsnetwork:fivead:2.6.20230607@aar"/>    <!-- Five -->
+```
+
+以下のように「2.5.20221226」バージョンに変更する必要があります。
+
+
+```
+    <androidPackage spec="com.linecorp.adsnetwork:fivead:2.5.20221226@aar"/>    <!-- Five -->
+```
+
 ### SDK 検証
   
 SDK導入後、テストモードにてSDKが正常に導入されているかを、下記手順にてチェックすることができます。<br>
