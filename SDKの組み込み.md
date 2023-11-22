@@ -6,9 +6,12 @@
 
 2, アドフリくん管理画面 の「ダウンロード」タブから**adfurikunSDK_Unity_moviereward.zip**をダウンロードします。  
 
-3, adfurikunPlugins.unitypackageをダブルクリックしてUnityにSDKをインポートします。   
+3, adfurikunPlugins.unitypackageをダブルクリックしてUnityにSDKをインポートします。
 
-4, OS毎に必要な設定を行います。
+4, [こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)のgithubリポジトリから最新の「AdfurikunDependencies.xml」ファイルをダウンロードし、プロジェクト内の既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替えます。
+    <br>（アドフリくんUnity SDK内部で利用するアドフリくんiOS/Android SDKを更新する為に必要な作業です。詳細については[こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/wiki/AdfurikunSDKのアップデート#adfurikun-iosandroid-sdk及びアドネットワークsdk-更新方法)をご参考下さい）
+
+5, OS毎に必要な設定を行います。
 - Androidの場合
   - External Dependency Managerを利用した、Android関連ライブラリを取得するために、AutoーResolutionを活性化する必要があります。
     - Assets -> External Dependency Manager -> Android Resolver -> Settings -> Enable Auto-Resolutionをチェック
@@ -22,11 +25,11 @@
     
     ![Sdk Setting](images/setting/1-1-1.png)
 
-5, 広告を表示するSceneにGame Objectを作成します。
+6, 広告を表示するSceneにGame Objectを作成します。
 
 ![Sdk Setting](images/setting/1-1-2.png)
  
-6, 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
+7, 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
 
 広告タイプ | Script
 :--- | :---
@@ -38,7 +41,7 @@
 
 ![Sdk Setting](images/setting/1-1-2-2.png)
 
-7, config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
+8, config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
 
 ![Sdk Setting](images/setting/1-1-3.png) 
 
