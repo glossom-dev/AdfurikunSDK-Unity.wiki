@@ -25,6 +25,21 @@ Fiveのバージョンを「20221226」に変更する必要があります。<b
     <androidPackage spec="com.linecorp.adsnetwork:fivead:2.5.20221226@aar"/>    <!-- Five -->
 ```
 
+### targetSdkVersion 34以上のアプリでビルドエラーが発生する場合
+
+### 対象アプリ
+
+「Assets/Editor/AdfurikunDependencies.xml」に以下のライブラリの記載があり、かつtargetSdkVersionが34の場合はビルドエラーが発生します。
+
+```
+・<androidPackage spec="androidx.legacy:legacy-support-v4:1.0.0"/>
+・<androidPackage spec="net.zucks:zucks-ad-network-sdk:6.0.0"/>               <!-- Zucks -->
+・<androidPackage spec="com.fyber:marketplace-sdk:8.2.3"/>                    <!-- Fyber -->
+```
+
+### 対応方法
+「Assets/Editor/AdfurikunDependencies.xml」ファイル内の上記ライブラリ記述の削除をお願いします。
+
 ### SDK 検証
   
 SDK導入後、テストモードにてSDKが正常に導入されているかを、下記手順にてチェックすることができます。<br>
