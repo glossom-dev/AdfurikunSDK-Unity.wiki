@@ -2,13 +2,16 @@
 
 ### Fiveでクラッシュする場合
 
-Fiveバージョン「20230215」「20230607」を導入している場合は、以下の内容のクラッシュが発生する恐れがあります。<br>
+「Five」をご利用時にアプリがクラッシュしてしまう事象が発生する恐れがあります。
+#### クラッシュ内容
 
 ```
 java.lang.AbstractMethodError: abstract method "void androidx.lifecycle.DefaultLifecycleObserver.onCreate(androidx.lifecycle.LifecycleOwner)"
 ```
-
-上記のクラッシュが発生する場合は、Fiveのバージョンを「20221226」に変更する必要があります。<br>
+#### 対象アプリ
+- minSdkVersionが23Ver以下でかつ、Fiveバージョン「20230215」「20230607」が導入されているアプリ
+#### 対応方法
+Fiveのバージョンを「20221226」に変更する必要があります。<br>
 変更方法は「Assets/Editor/AdfurikunDependencies.xml」ファイルのAndroidのFiveを導入する以下の行を、
 
 ```
