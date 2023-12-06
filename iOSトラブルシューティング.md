@@ -6,6 +6,14 @@ Xcodeプロジェクトの TARGETS「Unity-iPhone」→「Build Phases」→「C
 
 ![Localization](images/setting/ios_admob_native.png)
 
+## bitcodeのビルドエラーについて
+以下のようなbitcodeについてのビルドエラーが出力される場合は、XcodeのTARGETSから、「Unity-iPhone」と「UnityFramework」のBuild Settings内の「Enable Bitcode」をNOに設定して下さい。
+
+```
+〜 does not contain bitcode. You must rebuild it with bitcode enabled (Xcode setting ENABLE_BITCODE),
+obtain an updated library from the vendor, or disable bitcode for this target. file ~
+```
+
 ## 実行時の詳細なログを出力する方法
 
 お手数ですが、アドフリくん内部のファイルを修正頂く必要があります。
