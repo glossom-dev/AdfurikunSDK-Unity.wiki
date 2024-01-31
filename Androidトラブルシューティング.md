@@ -35,7 +35,7 @@ Fiveのバージョンを「20221226」に変更する必要があります。<b
 ```
 ・<androidPackage spec="androidx.legacy:legacy-support-v4:1.0.0"/>
 ・<androidPackage spec="net.zucks:zucks-ad-network-sdk:6.0.0"/>               <!-- Zucks -->
-・<androidPackage spec="com.fyber:marketplace-sdk:8.2.3"/>                    <!-- Fyber(Unity Platformバージョン「2021.3.31、2022.2.10、2023.1.17」以上で導入可能) -->
+・<androidPackage spec="com.fyber:marketplace-sdk:8.2.3"/>                    <!-- Fyber(Unity Platformバージョン2022.2.2以上で導入可能) -->
 ```
 
 ### 対応方法
