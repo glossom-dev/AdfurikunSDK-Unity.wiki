@@ -15,8 +15,6 @@
 - Androidの場合
   - External Dependency Managerを利用した、Android関連ライブラリを取得するために、AutoーResolutionを活性化する必要があります。
     - Assets -> External Dependency Manager -> Android Resolver -> Settings -> Enable Auto-Resolutionをチェック
-  - [注意] アドフリくんをAndroidで動作させるために必須のライブラリをインポートし忘れないようにご注意ください
-    - [対応バージョン・要件](対応バージョン・要件)
 - iOSの場合
   - [CocoaPods](https://cocoapods.org) 1.11.2バージョン以上が必要になります。
   - Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
