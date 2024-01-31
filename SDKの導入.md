@@ -9,7 +9,7 @@
 3, adfurikunPlugins.unitypackageをダブルクリックしてUnityにSDKをインポートします。
 
 4, [こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)のgithubリポジトリから最新の「AdfurikunDependencies.xml」ファイルをダウンロードし、プロジェクト内の既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替えます。
-    <br>（アドフリくんUnity SDK内部で利用するアドフリくんiOS/Android SDKを更新する為に必要な作業です。詳細については[こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/wiki/AdfurikunSDKのアップデート#adfurikun-iosandroid-sdk及びアドネットワークsdk-更新方法)をご参考下さい）
+    <br>（アドフリくんUnity SDK内部で利用するアドフリくんiOS/Android SDKを更新する為に必要な作業です。詳細については[こちら](SDKの更新)をご参考下さい）
 
 5, OS毎に必要な設定を行います。
 - Androidの場合
@@ -38,6 +38,8 @@
 ネイティブ | AdfurikunNativeAdViewUtility
 レクタングル | AdfurikunRectangleUtility
 バナー | AdfurikunBannerUtility
+アプリ起動時広告|AdfurikunAppOpenAdUtility
+
 
 ![Sdk Setting](images/setting/1-1-2-2.png)
 
