@@ -34,10 +34,10 @@
 * iOS
   * [[アドネットワークFyber導入方法]]
   * [iOS14以降の対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14以降の対応について)
-  * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
+  * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
   * [[iOSトラブルシューティング]]
 * Android
-  * [※ Android12対応について](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/Android12対応)
+  * [※ Android12対応について](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/Android12以上対応)
   * [[64Kを超えるメソット数に達した時の設定]]
   * [[Gradleビルド形式導入について]]
   * [[Androidトラブルシューティング]]
