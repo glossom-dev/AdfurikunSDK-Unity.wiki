@@ -32,7 +32,7 @@
 ### よくある質問
 * [[フリークエンシーキャップ]]
 * iOS
-  * [[アドネットワークFyber導入方法]]
+  * [[アプリ起動時にCrashが発生する時の対応方法]]
   * [iOS14以降の対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14以降の対応について)
   * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
   * [[iOSトラブルシューティング]]
