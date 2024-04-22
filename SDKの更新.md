@@ -24,8 +24,9 @@
  2, アドフリくん管理画面で**adfurikunSDK_Unity_moviereward.zip**をダウンロードし、フォルダ内の**adfurikunPlugins.unitypackage**をダブルクリックしてUnityプロジェクトにimportします。
 
  3, Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
- - 「Add use_frameworks! to Podfile」 チェックを外す
- - 「Always add the main target to Podfile」 チェックを外す
+    - 「Add use_frameworks! to Podfile」 チェックする
+    - 「Link frameworks statically」 チェックする
+    - 「Always add the main target to Podfile」 チェックを外す
 
  ![Sdk Setting](images/setting/1-1-1.png)
 
@@ -36,7 +37,7 @@ Adfurikun Unity SDKは、内部処理にアドフリくん iOS/Android SDKを使
 アドフリくん管理画面の[SDKダウンロードページ](https://adfurikun.jp/adfurikun/download)に新しいバージョンが更新されていない場合でも、[Adfurikun Unity SDK github](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)に新しいバージョン(タグ)が公開されている場合は以下手順に従ってアドフリくん iOS/Android SDK及びアドネットワークSDKを更新する事が出来ます。
 
 ### 更新方法
-- 以下GitHubリポジトリにバージョン毎の「AdfurikunDependencies.xml」ファイルを公開しております。導入するバージョンの「AdfurikunDependencies.xml」ファイルを既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替える事でiOS/Android SDK及びアドネットワークSDKを更新出来ます。<br>
+- 以下GitHubリポジトリにバージョン毎の「AdfurikunDependencies.xml」ファイルを公開しております。導入するバージョンの「AdfurikunDependencies.xml」ファイルを既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替える事でiOS/Android SDK及びアドネットワークSDKを更新出来ます。また、iOSの場合にはDynamic Frameworkになっている一部のアドネットワーク対応のためPostProcessファイルを更新してください。<br>
   - [AdfurikunDependencies.xmlファイルのLink](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)
 
 ### 補足
@@ -66,6 +67,24 @@ iOS関連のSDKはCocoaPods経由で導入しています。
     <iosPod name="AdfurikunSDK-iOS/Zucks" minTargetSdk="11.0" version="3.18.0.1"/>
 ```
 version Propertyを修正することで更新ができます。また、導入予定がないアドネットワークに対しては削除することができます。
+
+一部Dynamic Frameworkの場合、このまま導入するとアプリケーション起動時にCrashする恐れがあります。そのためXcode Project設定でEmbed Frameworkとして指定する必要があります。AdfurikunMovieRewardPostProcess.cs ではPost Processとして自動でEmbed Framework設定を行うようになっています。
+
+```
+// AppLovinを導入する場合にはこちらのコードをPostProcessに追加する
+if (useAppLovin) {
+	string framework = "AppLovinSDK";
+	string sdkVersion = "12.4.1"; // 導入予定のAppLovin SDK Versionを設定する
+	string frameworkDir = "AppLovinSDK/applovin-ios-sdk-" + sdkVersion; 
+	AddEmbeddedFramework(project, mainTargetGuid, framework, frameworkDir);
+}
+// maioを導入する場合にはこちらのコードをPostProcessに追加する
+if (useMaio) {
+	string framework = "Maio";
+	string frameworkDir = "MaioSDK-v2";
+	AddEmbeddedFramework(project, mainTargetGuid, framework, frameworkDir);
+}
+```
 
 ##### Android
 

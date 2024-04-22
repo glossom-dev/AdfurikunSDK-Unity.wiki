@@ -8,7 +8,7 @@
 
 3, adfurikunPlugins.unitypackageをダブルクリックしてUnityにSDKをインポートします。
 
-4, [こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)のgithubリポジトリから最新の「AdfurikunDependencies.xml」ファイルをダウンロードし、プロジェクト内の既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替えます。
+4, [こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)のgithubリポジトリから最新の「AdfurikunDependencies.xml」ファイルをダウンロードし、プロジェクト内の既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替えます。また、iOSの場合には「Assets/Editor/AdfurikunMovieRewardPostProcess.cs」ファイルを参考にしてPostProcessファイルを作成してください。
     <br>（アドフリくんUnity SDK内部で利用するアドフリくんiOS/Android SDKを更新する為に必要な作業です。詳細については[こちら](SDKの更新)をご参考下さい）
 
 5, OS毎に必要な設定を行います。
@@ -16,18 +16,21 @@
   - External Dependency Managerを利用した、Android関連ライブラリを取得するために、AutoーResolutionを活性化する必要があります。
     - Assets -> External Dependency Manager -> Android Resolver -> Settings -> Enable Auto-Resolutionをチェック
 - iOSの場合
-  - [CocoaPods](https://cocoapods.org) 1.11.2バージョン以上が必要になります。
+  - [CocoaPods](https://cocoapods.org) 1.14.2バージョン以上が必要になります。
   - Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
-    - 「Add use_frameworks! to Podfile」 チェックを外す
+    - 「Add use_frameworks! to Podfile」 チェックする
+    - 「Link frameworks statically」 チェックする
     - 「Always add the main target to Podfile」 チェックを外す
     
-    ![Sdk Setting](images/setting/1-1-1.png)
+![Sdk Setting](images/setting/1-1-1.png)
 
-6, 広告を表示するSceneにGame Objectを作成します。
+6, 導入するアドネットワークの指定を行います。詳細については[こちら](SDKの更新#アドフリくん iOS・Android SDK及びアドネットワークSDK 更新方法)をご参考下さい。
+
+7, 広告を表示するSceneにGame Objectを作成します。
 
 ![Sdk Setting](images/setting/1-1-2.png)
  
-7, 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
+8, 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
 
 広告タイプ | Script
 :--- | :---
@@ -41,7 +44,7 @@
 
 ![Sdk Setting](images/setting/1-1-2-2.png)
 
-8, config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
+9, config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
 
 ![Sdk Setting](images/setting/1-1-3.png) 
 
