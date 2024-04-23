@@ -24,13 +24,13 @@
     
 ![Sdk Setting](images/setting/1-1-1.png)
 
-6, 導入するアドネットワークの指定を行います。詳細については[こちら](SDKの更新#アドフリくん iOS・Android SDK及びアドネットワークSDK 更新方法)をご参考下さい。
+6, 導入するアドネットワークの指定を行います。詳細については[こちら](SDKの更新#アドフリくん-iosandroid-sdk及びアドネットワークsdk-更新方法)をご参考下さい。
 
 7, 広告を表示するSceneにGame Objectを作成します。
 
 ![Sdk Setting](images/setting/1-1-2.png)
  
-8, 作成たGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
+8, 作成したGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
 
 広告タイプ | Script
 :--- | :---
