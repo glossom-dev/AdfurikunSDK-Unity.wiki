@@ -9,22 +9,16 @@
 java.lang.AbstractMethodError: abstract method "void androidx.lifecycle.DefaultLifecycleObserver.onCreate(androidx.lifecycle.LifecycleOwner)"
 ```
 ### 対象アプリ
-- minSdkVersionが23Ver以下でかつ、Fiveバージョン「20230215」「20230607」が導入されているアプリ
+- minSdkVersionが23Ver以下のメディア様
+- Unity環境/アドフリくんSDK3.21.1Ver/FIVE SDK「20230215」「20230607」「20240214」を導入されているメディア様
+
 
 ### 対応方法
-Fiveのバージョンを「20221226」に変更する必要があります。<br>
-変更方法は「Assets/Editor/AdfurikunDependencies.xml」ファイルのAndroidのFiveを導入する以下の行を、
+以下のいずれかの修正を行って頂く必要がございます。<br>
 
-```
-    <androidPackage spec="com.linecorp.adsnetwork:fivead:2.6.20230607@aar"/>    <!-- Five -->
-```
-
-以下のように「2.5.20221226」バージョンに変更する必要があります。
-
-
-```
-    <androidPackage spec="com.linecorp.adsnetwork:fivead:2.5.20221226@aar"/>    <!-- Five -->
-```
+- アドフリくん Unity SDK 3.21.1.1Verに更新
+  - クラッシュが発生しないFIVEバージョン「20221226」を利用します
+- minSdkVersionが24Ver以上にアップデート
 
 ## targetSdkVersion 34以上のアプリでビルドエラーが発生する場合
 
