@@ -47,9 +47,3 @@
 9, config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
 
 ![Sdk Setting](images/setting/1-1-3.png) 
-
-
-## AndroidのGradle関連に関する注意
-
-Unityプラットホームバージョン毎にGradle方式及び中身が変わるため、パッケージのGradle関連ファイルを使うと、ビルドエラーが発生する場合があります。<br>
-ビルドエラーが発生した時、[[Gradleビルド形式導入について]]を参考して、手動で導入して下さい。
