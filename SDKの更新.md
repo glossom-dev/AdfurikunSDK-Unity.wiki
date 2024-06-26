@@ -39,6 +39,15 @@ Adfurikun Unity SDKは、内部処理にアドフリくん iOS/Android SDKを使
 ### 更新方法
 - 以下GitHubリポジトリにバージョン毎の「AdfurikunDependencies.xml」ファイルを公開しております。導入するバージョンの「AdfurikunDependencies.xml」ファイルを既存の「Assets/Editor/AdfurikunDependencies.xml」ファイルと入れ替える事でiOS/Android SDK及びアドネットワークSDKを更新出来ます。また、iOSの場合にはDynamic Frameworkになっている一部のアドネットワーク対応のためPostProcessファイルを更新してください。<br>
   - [AdfurikunDependencies.xmlファイルのLink](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)
+- External Dependency Managerのモジュールを3.22.0より低いバージョンから更新する時、GitHubリポジトリの「ExternalDependencyManager.zip」を解凍して切り替えてください。
+  - [ExternalDependencyManagerファイルのLink](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)
+- アプリ側でProGuardを使用する場合、以下のリンクからProGuard内容の「動画リワード ProGuard設定」部分を上書きしてください。
+  - [ProGuard内容のLink](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/SDKの組み込み#5-proguardの設定-)
+- Assets/Plugins/Androidフォルダから使用していないファイルを削除・改修してください。
+  - AndroidManifest.xmlからアドフリくん関連「uses-permission」と「activity」定義を削除してください。
+  - Template.gradleからアドフリくん関連定義を削除してください。
+  - libsフォルダからアドフリくん関連ファイルを削除してください。
+
 
 ### 補足
 
