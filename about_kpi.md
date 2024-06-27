@@ -23,7 +23,7 @@ ApplicationLogについては下記のテーブルをご参考ください。
 |ApplicationLogNotReadyAlert|広告の準備が間に合わなくて、アプリケーションの方でユーザに広告の準備ができなかったことをポップアップで表示した時|
 |ApplicationLogRewardCompleted|広告再生完了後、アプリケーションで報酬付与を成功した時|
 |ApplicationLogRewardError|広告再生完了後、アプリケーションで報酬付与を失敗した時|
-|ApplicationLogBeforeShowCMPage |広告視聴するポップアップが表示される1つ前の画面（UIViewController）が表示された時|
+|ApplicationLogBeforeShowCMPage |広告視聴するポップアップが表示される1つ前の画面（Scene）が表示された時|
 |ApplicationLogOnShowCMPage|アプリ側で広告設置しているページが表示された時|
 
 
