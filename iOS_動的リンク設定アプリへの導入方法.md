@@ -92,8 +92,6 @@ public class AdfurikunMovieRewardPostProcess {
             project.AddFrameworkToProject(target, "UIKit.framework", false);
             project.AddFrameworkToProject(target, "WebKit.framework", false);
             project.AddFileToBuild(target, project.AddFile("usr/lib/libz."+frameworkSuffix, "libz."+frameworkSuffix, PBXSourceTree.Sdk));
-            // Maioアダプタで@try利用のため
-            project.SetBuildProperty(target, "GCC_ENABLE_OBJC_EXCEPTIONS", "YES");
             
             // Pangle
             project.AddFrameworkToProject(target, "AdSupport.framework", false);
@@ -119,7 +117,7 @@ public class AdfurikunMovieRewardPostProcess {
             project.AddFileToBuild(target, project.AddFile("usr/lib/libiconv."+frameworkSuffix, "libiconv."+frameworkSuffix, PBXSourceTree.Sdk));
             project.AddFileToBuild(target, project.AddFile("usr/lib/libc++abi."+frameworkSuffix, "libc++abi."+frameworkSuffix, PBXSourceTree.Sdk));
             
-            //Exception
+            //@try利用のため
             project.SetBuildProperty(target, "GCC_ENABLE_OBJC_EXCEPTIONS", "YES");
             project.SetBuildProperty(target, "CLANG_ENABLE_OBJC_EXCEPTIONS", "YES");
             
