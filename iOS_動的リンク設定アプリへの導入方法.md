@@ -160,10 +160,10 @@ public class AdfurikunMovieRewardPostProcess {
 4. アドフリくんiOS SDKを[管理画面](https://adfurikun.jp/adfurikun/download)からダウンロードします。
 
 5. アドフリくんiOS SDK内に入っている「adnetworks」フォルダからAppLovin / Maio / Pangleのみを残し他のフォルダを削除します。<br>
-   ![Sdk Setting](images/other/1-1-1.png)
+   ![Sdk Setting](images/other/iOS_manual_integrate/1-1-1.png)
 
    Pangle/Pangle.embeddedframework/Frameworks/SDKフォルダ内の全xcframework内部の「ios-arm64_x86_64-simulator」フォルダを削除します。<br>
-   ![Sdk Setting](images/other/1-1-2.png)
+   ![Sdk Setting](images/other/iOS_manual_integrate/1-1-2.png)
 
 以下のコマンドでも削除出来ます。<br>
 
@@ -193,6 +193,6 @@ rm -rf Pangle/Pangle.embeddedframework/Frameworks/SDK/*/*/ios-arm64_x86_64-simul
 
 6. 「adnetworks」フォルダをAssets/Plugins/iOS内に追加します。
 
-![Sdk Setting](images/other/1-1-3.png)
+![Sdk Setting](images/other/iOS_manual_integrate/1-1-3.png)
 
 以上で作業は完了です。Dependency Managerの設定で「Link frameworks statically」のチェックを外してもビルドが通るようになります。
