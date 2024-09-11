@@ -159,7 +159,7 @@ public class AdfurikunMovieRewardPostProcess {
 
 4. アドフリくんiOS SDKを[管理画面](https://adfurikun.jp/adfurikun/download)からダウンロードします。
 
-5. アドフリくんiOS SDK内に入っている「adnetworks」フォルダからAppLovin / Maio / Pangleのみを残し他のフォルダを削除します。<br>
+5. アドフリくんiOS SDK内に入っている「adnetworks」フォルダからAppLovin / Maio / Pangle以外のフォルダを削除します。<br>
    ![Sdk Setting](images/other/iOS_manual_integrate/1-1-1.png)
 
    Pangle/Pangle.embeddedframework/Frameworks/SDKフォルダ内の全xcframework内部の「ios-arm64_x86_64-simulator」フォルダを削除します。<br>
