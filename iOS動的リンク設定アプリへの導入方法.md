@@ -1,4 +1,4 @@
-アドフリくんUnity SDKでは、導入時のDependency Managerの設定で「Link frameworks statically」のチェックを付けて静的リンクで導入する必要がありますが、アプリの他依存ライブラリはチェックを外す動的リンクにする必要があり設定が衝突してしまう場合があります。<br>
+アドフリくんUnity SDKでは、導入時のDependency Managerの設定（Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings）で「Link frameworks statically」のチェックを付けて静的リンクで導入する必要がありますが、アプリの他依存ライブラリでチェックを外す動的リンクにする必要がある場合は設定が衝突してしまいます。<br>
 この場合は、アドフリくんで依存している静的リンクで導入が必要なアドネットワーク(AppLovin、Maio、Pangle)のみDependency Manager/CocoaPodsを利用せず手動で導入し、他のADNW/ADF SDKは従来通りDependency Manager/CocoaPodsで導入する事で解決出来ます。<br>
 ※ AppLovin / Maio / Pangleを利用しない場合は、以下の対応を行わずに「Link frameworks statically」のチェックを外して導入する方法で問題ありません。
 
@@ -141,13 +141,6 @@ public class AdfurikunMovieRewardPostProcess {
             // Write.
             project.WriteToFile(projectPath);
         }
-    }
-    
-    private static void AddEmbeddedFramework(PBXProject project, string targetGuid, string framework, string frameworkDir) {
-        string frameworkFileName = framework + ".xcframework";
-        var src = Path.Combine("Pods", frameworkDir, frameworkFileName);
-        var frameworkPath = project.AddFile(src, src);
-        project.AddFileToEmbedFrameworks(targetGuid, frameworkPath);
     }
 }
 #endif
