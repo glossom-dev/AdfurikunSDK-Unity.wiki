@@ -4,7 +4,9 @@
 
 アドフリくんでは基本的にStatic Libraryとしてアドネットワークを導入していますが、次のアドネットワークはDynamicにしないとアプリ起動時にCrashが発生します。
 
+* AfiO
 * AppLovin
+* InMobi
 * maio
 
 [SDK更新方法](SDKの更新#iOS)にもあるように、Post Processを使って自動的にEmbed Frameworkとして指定することができますので、手順を確認してください。
@@ -12,7 +14,7 @@
 Post Processではなくて手動対応をする場合には下記手順を参考してください。
 
 
-## アドネットワークAppLovin、maioの手動導入方法
+## アドネットワークAfiO、AppLovin、InMobi、maioの手動導入方法
 
 1. 「Assets/Editor」フォルダ内のAdfurikunDependencies.xmlファイルの以下コメントアウトを外してFyberの導入を有効にします。<br>
 
