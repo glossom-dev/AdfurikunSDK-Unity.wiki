@@ -43,3 +43,19 @@ public static void SetDebugMode(bool mode)
 ```
 
 アドフリくんSDKのDebug Logを出力するかを設定します。
+
+---
+
+```C#
+public static void ApplicationIsForChild()
+```
+
+アプリケーションが子供向けの場合、特定のAdnetworkが動作しないようにします。
+
+現在のアドフリくんSDKでは次のアドネットワークが対象になります。
+
+停止されるアドネットワーク | 
+:--- | 
+AppLovin | 
+
+※ iOSのみ対応しています。Androidも今後対応予定です。
