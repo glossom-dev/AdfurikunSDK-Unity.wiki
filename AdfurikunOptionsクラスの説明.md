@@ -3,29 +3,33 @@
 ```C#
 public static void SetMovieSoundState(bool state)
 ```
+
 パラメータ | 説明
 :--- | :---
-`ADFMovieOptions_Sound_Default ` | デフォルト
-`ADFMovieOptions_Sound_On ` | 音有り
-`ADFMovieOptions_Sound_Off ` | 音無し
+`ture` | 音声有り
+`false` | 音声無し
 
-広告の音を出力設定をします。デフォルト設定ではリワード、インタースティシャルは音有り、ネイティブは音無しです。
+広告音コントロール可能なアドネットワーク(<a href="https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/広告音コントロール可能なアドネットワーク">iOS</a>, <a href="https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/広告音コントロール可能なアドネットワーク">Android</a>)の広告の、音声出力の設定を行います。<br>
+デフォルトの設定は以下の通りです。
+- リワード広告：音声有り
+- インタースティシャル広告：音声有り
+- ネイティブ広告：音声無し
 
 ---
 
 ```C#
 public static void SetRegion(AdfurikunOptionsRegion region)
 ```
+
 パラメータ | 説明
 :--- | :---
-`AdfurikunOptionsRegion.DEVICE ` | 端末の設定を使う、Default値
-`AdfurikunOptionsRegion.JAPAN ` | 地域を日本として設定する
-`AdfurikunOptionsRegion.FOREIGN ` | 地域を海外として設定する
+`AdfurikunOptionsRegion.DEVICE` | 端末の設定を使う
+`AdfurikunOptionsRegion.JAPAN` | 地域を日本として設定
+`AdfurikunOptionsRegion.FOREIGN` | 地域を海外として設定
 
-アドフリくんSDKは端末の言語設定を見て地域情報を判断して配信情報で使っています。[FAQ](https://support.adfurikun.jp/hc/ja/articles/360023114033-アドフリくんのSDKについて-iOS-Android-)
-ただ、端末の設定によって国内のみ配信されるアプリケーションで地域を海外だと判断されて想定している配信情報が動作しないケースなどがあります。
-
-このように、アプリケーションが配信される地域が国内のみ、または海外のみの場合には端末の設定ではなくてアプリケーションで設定することで配信情報が正常に動くようになります。
+デフォルト値に設定されている場合、端末の言語設定から判断した地域情報に基づいた広告が配信されます。<br>
+`JAPAN`または`FOREIGN`に設定すると、端末設定に関係なく、指定した地域向けの広告が配信されます。<br>
+詳しくは[Q.アドフリくんSDKでの言語判定はどのように行っていますか？](https://support.adfurikun.jp/hc/ja/articles/360023114033-%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93%E3%81%AESDK%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-iOS-Android#:~:text=Q.%E3%82%A2%E3%83%89%E3%83%95%E3%83%AA%E3%81%8F%E3%82%93SDK%E3%81%A7%E3%81%AE%E8%A8%80%E8%AA%9E%E5%88%A4%E5%AE%9A%E3%81%AF%E3%81%A9%E3%81%AE%E3%82%88%E3%81%86%E3%81%AB%E8%A1%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%E3%81%8B%EF%BC%9F)をご参照ください。
 
 ---
 
@@ -33,8 +37,14 @@ public static void SetRegion(AdfurikunOptionsRegion region)
 public static void SetTestMode(bool mode)
 ```
 
+パラメータ | 説明
+:--- | :---
+`ture` | テストモード
+`false` | 本番モード
+
 広告をテストモードで配信するかを設定します。アプリをリリースする時はfalseにして下さい。<br>
 アドネットワークによって動作が異なります。詳細は<a href="https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/テストモード#テストモードで可能な機能">iOS</a>、<a href="https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/テストモード#テストモードで可能な機能">Android</a>のドキュメントを参照ください。
+
 
 ---
 
@@ -42,20 +52,9 @@ public static void SetTestMode(bool mode)
 public static void SetDebugMode(bool mode)
 ```
 
+パラメータ | 説明
+:--- | :---
+`ture` | ON
+`false` | OFF
+
 アドフリくんSDKのDebug Logを出力するかを設定します。
-
----
-
-```C#
-public static void ApplicationIsForChild()
-```
-
-アプリケーションが子供向けの場合、特定のAdnetworkが動作しないようにします。
-
-現在のアドフリくんSDKでは次のアドネットワークが対象になります。
-
-停止されるアドネットワーク | 
-:--- | 
-AppLovin | 
-
-※ iOSのみ対応しています。Androidも今後対応予定です。

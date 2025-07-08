@@ -27,9 +27,12 @@ java.lang.AbstractMethodError: abstract method "void androidx.lifecycle.DefaultL
 「Assets/Editor/AdfurikunDependencies.xml」に以下のライブラリの記載があり、かつtargetSdkVersionが34の場合はビルドエラーが発生します。
 
 ```
-・<androidPackage spec="androidx.legacy:legacy-support-v4:1.0.0"/>
-・<androidPackage spec="net.zucks:zucks-ad-network-sdk:6.0.0"/>               <!-- Zucks -->
-・<androidPackage spec="com.fyber:marketplace-sdk:8.2.3"/>                    <!-- Fyber(Unity Platformバージョン2022.2.2以上で導入可能) -->
+<!-- Maio(Unity Platformバージョン「2022.1.0 ~ 2022.3.37, 2023.10以上, 6000.1.0以上」で利用可能) -->
+<androidPackage spec="com.maio:android-sdk-v2:2.0.4@aar"/>
+<!-- Fyber(Unity Platformバージョン「2021.3.42、2022.2.10、2023.1.17」以上で導入可能)-->
+<androidPackage spec="com.fyber:marketplace-sdk:8.3.7"/>
+<!-- Inmobi(Unity Platformバージョン「2020.3.20以上、2021.2.1 ~ 2021.2.19、2022.1.0 ~ 2022.3.37, 2023.10以上, 6000.1.0以上」で利用可能) -->
+<androidPackage spec="com.inmobi.monetization:inmobi-ads-kotlin:10.8.3"/>
 ```
 
 ### 対応方法

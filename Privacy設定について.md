@@ -1,104 +1,117 @@
-## GDPR関連設定方法
+## GDPR関連の設定方法
 
- アプリケーションをEU圏内のユーザにリリースする際には個人情報の使用についてユーザから同意を得る必要があります。
+アプリを EU 圏内のユーザー向けに提供する場合、個人情報の利用に関してユーザーから適切な同意を得る必要があります。<br>
+アドフリくん SDK では、提供されている API を通じて、ユーザーの同意状況を GDPR に対応したアドネットワークへ通知することが可能です。
 
- アドフリくんSDKが提供するAPIを呼び出すことで、ユーザからの同意有無をGDPR対応をしているアドネットワークに設定することができます。
+ ### API の使用方法
 
- ### APIの呼び出し
-
- **AdfurikunOptions**　Classには下記のプロパティがあり、ユーザからの同意有無を設定することができます。
+`AdfurikunOptions`クラスには、ユーザーの同意有無を設定できる以下のプロパティが用意されています。<br>
+アプリのユーザーが EU 圏外の場合、設定する必要はありません。<br>
+EU 圏内のユーザーに対してのみ、同意状況に応じてこの API を呼び出してください。
 
 ```c#
 public static void SetHasUserConsent(bool hasUserConsent)
 ```
 
- `hasUserConsent ` | ユーザが個人情報使用について同意しているか
+ `hasUserConsent` | ユーザーの個人情報使用に関する同意状況
  :--- | :---
  `null` | 未設定
- `YES` | EU圏内のユーザが個人情報使用について同意している
- `NO` | EU圏内のユーザが個人情報使用について同意してない
+ `true` | EU 圏内のユーザーが個人情報の使用に同意している
+ `false` | EU 圏内のユーザーが個人情報の使用に同意していない
 
- アプリケーションを使うユーザがEU圏外の場合には、この関数を呼び出す必要はありません。
- **EU圏内のみユーザの同意状況に合わせて関数を呼び出してください。**
-
- ### GDPR対応するアドネットワーク
+ ### GDPR に対応しているアドネットワー
 
  |アドネットワーク|
  | :-: |
+ |AdMob| 
  |AppLovin|
- |UnityAds|
- |AdColony|
- |Tapjoy|
- |Vungle|
- |Pangle|
- |AdMob|
+ |Fyber|
+ |InMobi|
  |IronSource|
  |Mintegral|
- |Fyber|
+ |Pangle|
+ |UnityAds|
+ |Vungle|
 
 
-## COPPA関連設定方法
+## COPPA関連の設定方法
 
-アプリケーションのリリースに向けてCOPPA関連の対応が必要な場合、導入するアドネットワークにも設定が必要になります。
+アプリをリリースするにあたり、COPPA への対応が必要な場合は、以下の API を使用して設定を行ってください。<br>
+なお、COPPA への対応が不要な場合は、本 API を呼び出さないでください。
 
-必要に応じて下記APIを使って設定を行ってください。なお、本機能はCOPPA対応は不必要な場合には呼び出さないでください。
+### API の使用方法
 
-### APIの呼び出し
-
-**AdfurikunOptions**　Classには下記のプロパティがあり、ユーザが13歳未満かを設定することができます。
+`AdfurikunOptions`クラスには、ユーザーが 13 歳未満であるかどうかを設定できる以下のプロパティが用意されています。
 
 ```c#
-public static void SetChildDirected(bool childDirected)
+public static void SetChildDirected(bool isChildDirected)
 ```
 
-`childDirected ` | ユーザが13歳未満かを設定
+`isChildDirected` | ユーザーが 13 歳未満かどうかの設定
 :--- | :---
-`YES` | COPPAに準じて個人情報を使わず広告を流すように設定
-`NO` | COPPAの対象外になるため、個人情報を使っての広告再生ができる
+`true` | COPPA に準拠し、個人情報を使用せずに広告を配信する
+`false` | COPPA の対象外として、個人情報を利用した広告配信が可能になる
 
-### COPPA対応するアドネットワーク
+### COPPA に対応しているアドネットワーク
 
-|アドネットワーク|
-| :-: |
-|AppLovin|
-|UnityAds|
-|AdColony|
-|Tapjoy|
-|Vungle|
-|Pangle|
+|アドネットワーク| 補足
+|:---|:---
 |AdMob|
+|AppLovin|※`true`の場合は機能が無効化され、一切配信のない状態になります。
+|Fyber|
+|InMobi|
 |IronSource|
 |Mintegral|
-|Fyber|
+|Pangle|
+|UnityAds|
+|Vungle|
 
 
-## Google Families Policy関連設定方法（Androidのみ）
+## Google Families Policy 関連の設定方法（Androidのみ）
 
-アプリケーションのリリースに向けてGoogle Families Policy関連の対応が必要な場合、導入するアドネットワークにも設定が必要になります。
+アプリをリリースする際に Google Families Policy への対応が求められる場合、以下の API を使用して設定を行ってください。<br>
+なお、Google Families Policy への対応が不要な場合は、この API を呼び出さないでください。
 
-必要に応じて下記APIを使って設定を行ってください。なお、本機能はGoogle Families Policy対応は不必要な場合には呼び出さないでください。
+### API の使用方法
 
-### APIの呼び出し
-
-**AdfurikunOptions**　Classには下記のプロパティがあり、ユーザが13歳未満の子供向けに作られているアプリかを設定することができます。
+`AdfurikunOptions`クラスには、アプリが13歳未満の子供を主な対象としているかどうかを設定できるプロパティが用意されています。
 
 ```c#
-public static void SetGoogleFamiliesPolicy(bool googleFamiliesPolicy)
+public static void SetGoogleFamiliesPolicy(bool isGoogleFamiliesPolicy)
 ```
 
-`googleFamiliesPolicy ` | ユーザが13歳未満の子供向けに作られているアプリかを設定
+`isGoogleFamiliesPolicy` | アプリが 13 歳未満の子供向けであるかの設定
 :--- | :---
-`YES` | Google Families Policyに準じて個人情報を使わず広告を流すように設定（13 歳未満の子供向け・子供を含むすべての人に向け）
-`NO` | Google Families Policyの対象外になるため、個人情報を使っての広告再生ができる
+`true` | Google Families Policy に準拠し、個人情報を使用せずに広告を配信する<br>（13 歳未満の子供向け、または子供を含むすべてのユーザー向けアプリ）
+`false` | Google Families Policy の対象外として、個人情報を利用した広告配信が可能になる
 
-### Google Families Policy対応するアドネットワーク
+### Google Families Policy 対応するアドネットワーク
 
-|アドネットワーク|
-| :-: |
-|AppLovin|
-|UnityAds|
-|AdColony|
-|Vungle|
-|AdMob|
-|IronSource|
-|Fyber|
+アドネットワーク| 補足
+:--- | :---
+AdMob|
+AppLovin|※`true`の場合は機能が無効化され、一切配信のない状態になります。
+Fyber|
+InMobi|
+IronSource|
+UnityAds|
+Vungle|
+
+## 子供向けアプリケーションに対する、特定アドネットワークの無効化について
+
+アプリが主に13歳未満の子供向けに設計されている場合、以下の API を使用して設定を行ってください。<br>
+アドフリくん SDK では、提供されている API を通じて、子供向けアプリでは利用できないアドネットワークの動作を封鎖することができます。
+
+### API の使用方法
+
+`AdfurikunOptions`クラスの以下のメソッドを使用して、子供向けアプリでの特定アドネットワークの動作を無効化します。
+
+```c#
+public static void ApplicationIsForChild()
+```
+
+### 対応するアドネットワーク
+
+アドネットワーク| 補足
+:--- | :---
+AppLovin|[AppLovinの利用規約](https://www.applovin.com/terms/) に従い、子供向けアプリでは無効化
