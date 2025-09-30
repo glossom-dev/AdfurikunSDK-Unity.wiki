@@ -31,7 +31,7 @@ iOSとAndroidの設定方法が違いますので、導入予定のOSに合わ�
 AdfurikunDependencies.xmlファイルにはデフォルトでAdMob Mediation Adapterファイルが導入されないようにコメントアウトされています。**必ず下記のようにコメント処理を削除**してください。<br>
 
 ```
-<iosPod name="AdfurikunSDK-iOS/AdMobMediationAdapter" minTargetSdk="12.0" version="3.23.1" />
+<iosPod name="AdfurikunSDK-iOS/AdMobMediationAdapterUnity" minTargetSdk="13.0" version="4.2.0" />
 ```
 
 Androidと同様、導入予定がないアドネットワークや開発環境に合わせて必要ない内容については削除してください。<br>
@@ -45,3 +45,136 @@ AppLovinとmaioなどコメントにもあるようにDynamic Framework形式の
 ## 実装
 
 上記の手順通りにAdMobの管理画面設定とAdMob Mediation Adapterの導入に問題なければ、アドフリくんに関する追加実装なしでアドフリくんの広告枠に設定されているアドネットワークの再生ができるようになります。
+
+## アドフリくんSDKの機能設定
+
+AdMobメディエーションでアドフリくんSDKがサポートする機能を使う場合には、AdfurikunAdMobMediationExtrasを使うことで実装ができます。
+
+```
+var adRequest = new AdRequest();
+
+var mediationExtras = new AdfurikunAdMobMediationExtras(AdfurikunAdMobMediationExtras.AdType.REWARD);
+mediationExtras.SetDebugMode(true);
+mediationExtras.SetSoundState(true);
+mediationExtras.SetHasUserConsent(false);
+mediationExtras.SetChildDirected(false);
+mediationExtras.SetGoogleFamiliesPolicy(false);
+mediationExtras.SetApplicationForChild(true);
+var customParams = new Dictionary<string, string>() {
+             {"custom_params_key_1", "custom_params_value_1"},
+             {"custom_params_key_2", "custom_params_value_2"}
+};
+mediationExtras.SetCustomParams(customParams);
+mediationExtras.SetLoadTimeout(3.0f);
+mediationExtras.SetNativeAdSize(320, 180);
+
+mediationExtras.SetupMediationExtras(adRequest);
+```
+
+AdfurikunAdMobMediationExtras Objectを生成して必要な設定をした後、AdMobのRequestで使うAdRequest Objectにセットアップすることでアドフリくんの機能が使えるようになります。
+
+### AdfurikunAdMobMediationExtrasファイルをコピー
+
+[GitHubリポジトリ](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)から最新の「AdfurikunAdMobMediationExtras.cs」ファイルをダウンロードし、プロジェクト内に「Assets」フォルダにファイルをコピーします。
+
+### MediationExtras Object生成
+
+AdfurikunAdMobMediationExtras Objectを生成するにはAdfurikunAdMobMediationExtras.AdType に定義されている広告タイプをパラメータとして渡します。
+
+```cs
+public enum AdType
+{
+            APP_OPEN_AD = 0,
+            REWARD = 1,
+            INTERSTITIAL = 2,
+            NATIVE_AD = 3,
+            RECTANGLE = 4,
+            BANNER = 5
+}
+```
+
+### MediationExtras Property設定
+
+アドフリくんSDKの機能を使う場合にはAdfurikunAdMobMediationExtras Classが提供する関数を呼び出してください。関数一覧は次のようです。
+
+```cs
+Debug Log出力モードを設定（true: ON、false: OFF）
+
+public void SetDebugMode(bool isDebugMode)
+```
+
+```cs
+音をコントロールを設定（true: BGM ON、false: Mute）
+端末設定に合わせる場合には、この関数を設定しないでください。
+
+public void SetSoundState(bool soundState)
+```
+
+```cs
+ユーザーGDPR同意の設定（true: 同意する、false: 同意しない）
+EU地域外の場合には、この関数を設定しないでください。
+
+public void SetHasUserConsent(bool hasUserConsent)
+```
+
+```cs
+ユーザーCOPPAの設定（true: 同意する、false: 同意しない）
+COPPA対応が必要ない場合には、この関数を設定しないでください。
+
+public void SetChildDirected(bool isChildDirected)
+```
+
+```cs
+Googleファミリーポリシーの設定（true: 同意する、false: 同意しない）
+
+public void SetGoogleFamiliesPolicy(bool isGoogleFamiliesPolicy)
+```
+
+```cs
+子供向けのアプリケーションで特定アドネットワークを停止の設定（true: 停止する、false: 停止しない）
+
+public void SetApplicationForChild(bool isApplicationForChild)
+```
+
+```cs
+カスタムパラメータ情報の設定
+
+public void SetCustomParams(Dictionary<string, string> customParams)
+```
+
+```cs
+広告Loadタイムアウトの設定
+
+public void SetLoadTimeout(float timeout)
+```
+
+```cs
+NativeAdのサイズの設定
+
+public void SetNativeAdSize(int width, int height)
+```
+
+### MediationExtras ObjectをRequestに指定
+
+設定がおわりましたらMediationExtras ObjectをAdMobのAdRequest Objectに設定します。設定するにはAdfurikunAdMobMediationExtras ClassのSetupMediationExtras関数を使います。
+
+```cs
+mediationExtras.SetupMediationExtras(adRequest);
+```
+例のように、AdRequest ObjectをパラメータとしてSetupMediationExtras関数を呼び出します。その後AdRequestをAdMobの広告呼び出し時に使えばアドフリくんSDKの機能が連携されて使えるようになります。
+
+```cs
+        RewardedAd.Load(AdfurikunSampleUtility.REWARD_UNIT_ID, adRequest, (RewardedAd ad, LoadAdError error) =>
+        {
+            if (error != null)
+            {
+                AddLog("準備失敗(code:" + error.GetCode() + ", message:" + error.GetMessage() + ")");
+                Debug.Log("AdMobRewardScene LoadError code:" + error.GetCode() + ", message:" + error.GetMessage());
+                return;
+            }
+            AddLog("準備完了");
+            Debug.Log("AdMobRewardScene LoadSuccess");
+            rewardedAd = ad;
+        });
+
+```
