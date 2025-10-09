@@ -46,6 +46,7 @@
   * [※ Android12対応について](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/Android12以上対応)
   * [[64Kを超えるメソット数に達した時の設定]]
   * [[Androidトラブルシューティング]]
+  * [[アドネットワーク別注意点]]
 * [FAQ](https://support.adfurikun.jp/hc/ja)
 
 ### その他
