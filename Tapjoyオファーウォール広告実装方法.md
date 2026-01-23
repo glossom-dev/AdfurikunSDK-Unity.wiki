@@ -36,7 +36,11 @@ public class MainScreen : MonoBehaviour
         Tapjoy.OnConnectFailed += HandleConnectFailed;
         Tapjoy.OnConnectWarning += HandleConnectWarning;
         
-        Tapjoy.Connect("Tapjoy SDK Key");
+        Dictionary<string,string> connectFlags = new Dictionary<string,string>();
+        //Self‑Managed 通貨を使用する場合は、connect フラグを使ってユーザー ID を設定する必要があります。
+        connectFlags.Add("TJC_OPTION_USER_ID", "<USER_ID_HERE>");
+
+        Tapjoy.Connect("Tapjoy SDK Key", connectFlags);
     }
     
     void HandleConnectSuccess()
