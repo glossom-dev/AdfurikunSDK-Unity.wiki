@@ -1,13 +1,11 @@
-本ページではAdMobの配下でアドフリくんSDKを導入する時の手順を説明します。
+# AdMobメディエーションを利用した実装方法
+AdMobメディエーションを利用してアドフリくんの広告を表示することができます。<br>
+実装手順に従い、各広告を導入してください。<br>
+追加情報については、[AdMob公式ガイド](https://developers.google.com/admob/unity/mediation?hl=ja)を参照してください。
 
-## AdMobメディエーション設定
-
-AdMobメディエーションの設定についてはアドフリくんSDKのマニュアルを参考にしてください。<br>
-iOSとAndroidの設定方法が違いますので、導入予定のOSに合わせて全ての設定を行なってください。<br>
-
-[iOSのAdMobメディエーション設定](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMobメディエーション実装方法)<br>
-[AndroidのAdMobメディエーション設定](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/AdMobメディエーション実装方法)<br>
-
+ ## AdMob管理画面でメディエーションを作成<a id="admob-01"></a>
+ 
+ [AdMob管理画面でメディエーションを作成](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMob管理画面でメディエーションを作成)ページを参考に作成してください。
 
 ## AdMob Mediation Adapter 導入
 
@@ -17,24 +15,24 @@ iOSとAndroidの設定方法が違いますので、導入予定のOSに合わ�
 
 ### 導入するアドネットワークの情報選択
 
-上記のファイルの中には、Androidの場合はアドフリくんがサポートする全てのアドネットワーク情報が、iOSの場合には一部Dynamic FrameworkのアドネットワークとAdMob Mediation Adapterの情報がコメントアウトされています。実際に導入予定のアドネットワークの情報に合わせてファイルを修正してください。
+上記のファイルの中には、Androidの場合はアドフリくんがサポートする全てのアドネットワーク情報が、iOSの場合には一部Dynamic FrameworkのアドネットワークとAdMob Mediation Adapterの情報がコメントアウトされています。導入予定のアドネットワークの情報に合わせてファイルを修正してください。
 
 #### Android
 
-**androidPackages** Sectionに定義されているアドネットワークおよびアドフリくんSDKが導入されるようになります。導入予定がないアドネットワークや開発環境に合わせて必要ない内容については削除してください。<br>
+**androidPackages** Sectionに定義されているアドネットワークおよびアドフリくんSDKが導入されます。導入しないアドネットワークや開発環境に合わせて必要の無い内容については削除してください。<br>
 
 また、アプリ側でProGuardを使用する場合、[Androidの導入手順](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドフリくんSDKの導入#5-proguardの設定)からProGuard内容の「動画リワード ProGuard設定」部分を上書きしてください。
 
 #### iOS
 
-**iosPods** Sectionに定義されているアドネットワークおよびアドフリくんSDKが導入されるようになります。<br>
+**iosPods** Sectionに定義されているアドネットワークおよびアドフリくんSDKが導入されます。<br>
 AdfurikunDependencies.xmlファイルにはデフォルトでAdMob Mediation Adapterファイルが導入されないようにコメントアウトされています。**必ず下記のようにコメント処理を削除**してください。<br>
 
 ```
-<iosPod name="AdfurikunSDK-iOS/AdMobMediationAdapterUnity" minTargetSdk="13.0" version="4.2.0" />
+<iosPod name="AdfurikunSDK-iOS/AdMobMediationAdapterUnity" minTargetSdk="13.0" version="x.y.z" />
 ```
 
-Androidと同様、導入予定がないアドネットワークや開発環境に合わせて必要ない内容については削除してください。<br>
+Androidと同様、導入しないアドネットワークや開発環境に合わせて必要ない内容については削除してください。<br>
 
 AppLovinとmaioなどコメントにもあるようにDynamic Framework形式のためXcode Projectの設定変更が必要です。手動で対応するか[マニュアル](https://github.com/glossom-dev/AdfurikunSDK-Unity/wiki/SDKの更新#ios)を参考にしてPostProcessファイルを修正することで自動対応ができます。
 
@@ -178,3 +176,7 @@ mediationExtras.SetupMediationExtras(adRequest);
         });
 
 ```
+
+## アドフリくん広告の表示確認手順
+ 
+ [[AdMobメディエーション広告表示確認手順]]ページを参考に広告の表示確認を行なってください。
