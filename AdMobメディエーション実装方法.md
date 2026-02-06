@@ -179,4 +179,4 @@ mediationExtras.SetupMediationExtras(adRequest);
 
 ## アドフリくん広告の表示確認手順
  
- [[AdMobメディエーション広告表示確認手順]]ページを参考に広告の表示確認を行なってください。
+  [AdMobメディエーション広告表示確認手順](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMobメディエーション広告表示確認手順)ページを参考に広告の表示確認を行なってください。
