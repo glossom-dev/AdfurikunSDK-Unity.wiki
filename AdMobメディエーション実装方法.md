@@ -40,9 +40,11 @@ AppLovinとmaioなどコメントにもあるようにDynamic Framework形式の
 
 アドフリくんSDKを更新する時にも同じ方法で、最新のAdfurikunDependencies.xmlファイルをダウンロードして既存のファイルを差し替えることでSDKの更新ができます。
 
-## 実装
+## AdMobの実装
 
-上記の手順通りにAdMobの管理画面設定とAdMob Mediation Adapterの導入に問題なければ、アドフリくんに関する追加実装なしでアドフリくんの広告枠に設定されているアドネットワークの再生ができるようになります。
+AdMobの実装方法通りにアプリケーションの方で実装をしてください。<br>
+[AdMobの実装マニュアル](https://developers.google.com/admob/unity/quick-start?hl=ja)<br>
+上記の手順通りにAdMobの管理画面設定とAdMob Mediation Adapterの導入、AdMobの実装に問題なければ、アドフリくんに関する追加実装なしでアドフリくんの広告枠に設定されているアドネットワークの再生ができるようになります。
 
 ## アドフリくんSDKの機能設定
 
