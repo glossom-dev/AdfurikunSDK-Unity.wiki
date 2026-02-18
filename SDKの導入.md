@@ -24,24 +24,4 @@
     
 ![Sdk Setting](images/setting/1-1-1.png)
 
-7. 導入するアドネットワークの指定を行います。詳細については[こちら](SDKの更新#アドフリくん-iosandroid-sdk及びアドネットワークsdk-更新方法)をご参考下さい。
-8. 広告を表示するSceneにGame Objectを作成します。
-
-![Sdk Setting](images/setting/1-1-2.png)
- 
-9. 作成したGame Objectを選択し、Add Componentメニューから表示する広告種類に合わせてScriptを追加します。
-
-広告タイプ | Script
-:--- | :---
-動画リワード | AdfurikunMovieRewardUtility
-インタースティシャル | AdfurikunInterstitialUtility
-ネイティブ | AdfurikunNativeAdViewUtility
-レクタングル | AdfurikunRectangleUtility
-バナー | AdfurikunBannerUtility
-アプリ起動時広告|AdfurikunAppOpenAdUtility
-
-![Sdk Setting](images/setting/1-1-2-2.png)
-
-10. Config 「iPhone App ID」「Android App ID」に広告枠IDを入力します。
-
-![Sdk Setting](images/setting/1-1-3.png) 
+7. 導入するアドネットワークの指定を行います。詳細については[SDKの更新ページ](SDKの更新#adfurikundependenciesxml-の内容について)にあるアドフリくん iOS・Android SDK及びアドネットワークSDK 更新方法をご参考下さい。

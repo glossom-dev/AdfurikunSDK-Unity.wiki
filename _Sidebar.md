@@ -1,5 +1,7 @@
 ### 更新履歴
 * [[更新履歴]]
+* [[ver4.3.0の変更内容]]
+* [[ver3.x.x系から4.x.x系への移行について]]
 * [[Google Mobile Ads (GMA) SDK のバージョンに関する警告について]]
 
 ### SDKの導入及び更新
@@ -46,14 +48,11 @@
   * [[iOS動的リンク設定アプリへの導入方法]]
   * [[iOSトラブルシューティング]]
 * Android
-  * [※ Android12対応について](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/Android12以上対応)
-  * [[64Kを超えるメソット数に達した時の設定]]
   * [[Androidトラブルシューティング]]
   * [[アドネットワーク別注意点]]
 * [FAQ](https://support.adfurikun.jp/hc/ja)
 
 ### その他
 * [[自動モードから手動モードへの移行手順]]
-* [[エラーコードリファレンス]]
+* [[エラークラスの説明]]
 * [[静止画広告SDKから動画広告SDKへの移行について]]
-* [[ver3.x.x系から4.x.x系への移行について]]

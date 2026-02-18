@@ -97,21 +97,30 @@ IronSource|
 UnityAds|
 Vungle|
 
-## 子供向けアプリケーションに対する、特定アドネットワークの無効化について
 
-アプリが主に13歳未満の子供向けに設計されている場合、以下の API を使用して設定を行ってください。<br>
-アドフリくん SDK では、提供されている API を通じて、子供向けアプリでは利用できないアドネットワークの動作を封鎖することができます。
+## 未成年ユーザーに対する、特定アドネットワークの無効化について
+
+ユーザーが未成年（18歳未満）の場合、以下の API を使用して設定を行ってください。<br>
+利用規約により未成年の利用を禁止されているアドネットワークの動作を封鎖することができます。
 
 ### API の使用方法
 
-`AdfurikunOptions`クラスの以下のメソッドを使用して、子供向けアプリでの特定アドネットワークの動作を無効化します。
+`AdfurikunOptions `クラスの以下のメソッドを使用して、未成年ユーザーに対して特定アドネットワークの動作を無効化します。
 
 ```c#
-public static void ApplicationIsForChild()
+public static void SetUserIsMinor()
 ```
 
 ### 対応するアドネットワーク
 
-アドネットワーク| 補足
-:--- | :---
-AppLovin|[AppLovinの利用規約](https://www.applovin.com/terms/) に従い、子供向けアプリでは無効化
+|アドネットワーク|
+|:---|
+|AdMob|
+|AppLovin|
+|Fyber|
+|InMobi|
+|IronSource|
+|Mintegral|
+|Pangle|
+|UnityAds|
+|Vungle|
