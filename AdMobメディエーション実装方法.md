@@ -34,7 +34,7 @@ AdfurikunDependencies.xmlファイルにはデフォルトでAdMob Mediation Ada
 
 Androidと同様、導入しないアドネットワークや開発環境に合わせて必要ない内容については削除してください。<br>
 
-AppLovinとmaioなどコメントにもあるようにDynamic Framework形式のためXcode Projectの設定変更が必要です。手動で対応するか[マニュアル](https://github.com/glossom-dev/AdfurikunSDK-Unity/wiki/SDKの更新#ios)を参考にしてPostProcessファイルを修正することで自動対応ができます。
+AppLovinやmaioなどは、AdfurikunDependencies.xmlファイル内のコメントにもあるようにDynamic Framework形式のためXcode Projectの設定変更が必要です。手動で対応するか[マニュアル](https://github.com/glossom-dev/AdfurikunSDK-Unity/wiki/SDKの更新#ios)を参考にしてPostProcessファイルを修正することで自動対応ができます。PostProcessファイルは[こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/blob/master/AdfurikunMovieRewardPostProcess.cs)からも確認出来ます。
 
 ### アドフリくんSDKの更新
 
