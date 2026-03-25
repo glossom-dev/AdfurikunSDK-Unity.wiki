@@ -6,9 +6,9 @@ Unity環境ではExternal Dependency Manager For Unityを利用してアドフ�
 
 [AdMob Plugin導入手順](https://github.com/glossom-dev/AdfurikunSDK-Unity/wiki/AdMobメディエーション実装方法)
 
-[iOSの導入手順]()
+[iOSの導入手順](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMobMCMでのアドネットワーク導入手順)
 
-[Androidの導入手順]()
+[Androidの導入手順](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/AdMobMCMでのアドネットワーク導入手順)
 
 Unity環境下でアドフリくんSDK、AdMob及び導入するアドネットワークSDKを導入する手順は下記になります。詳細内容は上記のマニュアルページを参考にしてください。
 
