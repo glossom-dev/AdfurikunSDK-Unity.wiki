@@ -69,7 +69,6 @@ iOS関連のSDKはCocoaPods経由で導入しています。
     <iosPod name="AdfurikunSDK-iOS/NendAd" minTargetSdk="11.0" version="3.18.0.1"/>
     <iosPod name="AdfurikunSDK-iOS/Pangle" minTargetSdk="11.0" version="3.18.0.1"/>
     <iosPod name="AdfurikunSDK-iOS/AdMob" minTargetSdk="11.0" version="3.18.0.1"/>
-    <iosPod name="AdfurikunSDK-iOS/ironSource" minTargetSdk="11.0" version="3.18.0.1"/>
     <iosPod name="AdfurikunSDK-iOS/Mintegral" minTargetSdk="11.0" version="3.18.0.1"/>
     <iosPod name="AdfurikunSDK-iOS/Zucks" minTargetSdk="11.0" version="3.18.0.1"/>
 ```
@@ -119,7 +118,6 @@ Android 関連の情報は Maven 形式で記載されています。
     <androidPackage spec="com.vungle:vungle-ads:7.6.3"/>                          <!-- Vungle -->
     <androidPackage spec="com.linecorp.adsnetwork:fivead:2.9.20251028"/>          <!-- Five -->
     <androidPackage spec="com.pangle.global:pag-sdk:7.8.0.8"/>                    <!-- Pangle -->
-    <androidPackage spec="com.unity3d.ads-mediation:mediation-sdk:9.2.0"/>        <!-- IronSource -->
     <androidPackage spec="com.mbridge.msdk.oversea:mbridge_android_sdk:17.0.61"/> <!-- Mintegral -->
     <androidPackage spec="com.fyber:marketplace-sdk:8.4.2"/>                      <!-- Fyber -->
     <androidPackage spec="com.inmobi.monetization:inmobi-ads-kotlin:11.1.0"/>     <!-- InMobi -->

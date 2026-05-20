@@ -19,7 +19,7 @@ public static void SetHasUserConsent(bool hasUserConsent)
  `true` | EU 圏内のユーザーが個人情報の使用に同意している
  `false` | EU 圏内のユーザーが個人情報の使用に同意していない
 
- ### GDPR に対応しているアドネットワー
+### GDPR に対応しているアドネットワーク
 
  |アドネットワーク|
  | :-: |
@@ -27,7 +27,6 @@ public static void SetHasUserConsent(bool hasUserConsent)
  |AppLovin|
  |Fyber|
  |InMobi|
- |IronSource|
  |Mintegral|
  |Pangle|
  |UnityAds|
@@ -52,20 +51,27 @@ public static void SetChildDirected(bool isChildDirected)
 `true` | COPPA に準拠し、個人情報を使用せずに広告を配信する
 `false` | COPPA の対象外として、個人情報を利用した広告配信が可能になる
 
-### COPPA に対応しているアドネットワーク
+### 動作が無効化されるアドネットワーク
 
-|アドネットワーク| 補足
-|:---|:---
-|AdMob|
-|AppLovin|※`true`の場合は機能が無効化され、一切配信のない状態になります。
-|Fyber|
-|InMobi|
-|IronSource|
-|Mintegral|
+以下のアドネットワークは、`isChildDirected`を`true`に設定すると広告配信が無効化されます。
+
+|アドネットワーク|
+|:---|
+|AppLovin|
 |Pangle|
-|UnityAds|
 |Vungle|
 
+### 個人情報を使用せずに広告を配信するアドネットワーク
+
+以下のアドネットワークは、`isChildDirected`を`true`に設定すると個人情報を使用しない形で広告を配信します。
+
+|アドネットワーク|
+|:---|
+|AdMob|
+|Fyber|
+|InMobi|
+|Mintegral|
+|UnityAds|
 
 ## Google Families Policy 関連の設定方法（Androidのみ）
 
@@ -85,23 +91,33 @@ public static void SetGoogleFamiliesPolicy(bool isGoogleFamiliesPolicy)
 `true` | Google Families Policy に準拠し、個人情報を使用せずに広告を配信する<br>（13 歳未満の子供向け、または子供を含むすべてのユーザー向けアプリ）
 `false` | Google Families Policy の対象外として、個人情報を利用した広告配信が可能になる
 
-### Google Families Policy 対応するアドネットワーク
+### 動作が無効化されるアドネットワーク
 
-アドネットワーク| 補足
-:--- | :---
-AdMob|
-AppLovin|※`true`の場合は機能が無効化され、一切配信のない状態になります。
-Fyber|
-InMobi|
-IronSource|
-UnityAds|
-Vungle|
+以下のアドネットワークは、`isGoogleFamiliesPolicy`を`true`に設定すると広告配信が無効化されます。
 
+|アドネットワーク|
+|:---|
+|AppLovin|
+|Pangle|
+|Vungle|
+
+### 個人情報を使用せずに広告を配信するアドネットワーク
+
+以下のアドネットワークは、`isGoogleFamiliesPolicy`を`true`に設定すると個人情報を使用しない形で広告を配信します。
+
+|アドネットワーク|
+|:---|
+|AdMob|
+|Fyber|
+|InMobi|
+|Mintegral|
+|UnityAds|
 
 ## 未成年ユーザーに対する、特定アドネットワークの無効化について
 
-ユーザーが未成年（18歳未満）の場合、以下の API を使用して設定を行ってください。<br>
-利用規約により未成年の利用を禁止されているアドネットワークの動作を封鎖することができます。
+ユーザーが未成年（18 歳未満）の場合、以下の API を使用して設定を行ってください。<br>
+この設定により、利用規約で未成年の利用が禁止されているアドネットワークを無効化し、広告の配信を停止することができます。<br>
+また、一部のアドネットワークについては、個人情報を使用しない形での広告配信に切り替わります。
 
 ### API の使用方法
 
@@ -111,16 +127,24 @@ Vungle|
 public static void SetUserIsMinor()
 ```
 
-### 対応するアドネットワーク
+### 動作が無効化されるアドネットワーク
+
+以下のアドネットワークは、`SetUserIsMinor()` を呼び出すと広告配信が無効化されます。
+
+|アドネットワーク|
+|:---|
+|AppLovin|
+|Pangle|
+|Vungle|
+
+### 個人情報を使用せずに広告を配信するアドネットワーク
+
+以下のアドネットワークは、`SetUserIsMinor()` を呼び出すと個人情報を使用しない形で広告を配信します。
 
 |アドネットワーク|
 |:---|
 |AdMob|
-|AppLovin|
 |Fyber|
 |InMobi|
-|IronSource|
 |Mintegral|
-|Pangle|
 |UnityAds|
-|Vungle|

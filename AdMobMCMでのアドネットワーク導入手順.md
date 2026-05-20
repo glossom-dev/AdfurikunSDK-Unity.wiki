@@ -29,7 +29,6 @@ Unity環境下でアドフリくんSDK、AdMob及び導入するアドネット�
     <androidPackage spec="com.google.ads.mediation:vungle:7.6.3.1"/>        // Vungle
     <androidPackage spec="com.google.ads.mediation:line:2.9.20251028.0"/>   // Five
     <androidPackage spec="com.google.ads.mediation:pangle:7.8.0.8.0"/>      // Pangle
-    <androidPackage spec="com.google.ads.mediation:ironsource:9.2.0.0"/>    // IronSource
     <androidPackage spec="com.google.ads.mediation:mintegral:17.0.61.1"/>   // Mintegral
     <androidPackage spec="com.google.ads.mediation:fyber:8.4.2.1"/>         // Fyber
     <androidPackage spec="com.google.ads.mediation:inmobi:11.1.0.1"/>       // InMobi
@@ -40,7 +39,6 @@ Unity環境下でアドフリくんSDK、AdMob及び導入するアドネット�
     <iosPod name="GoogleMobileAdsMediationLine"/>        # Five
     <iosPod name="GoogleMobileAdsMediationFyber"/>       # Fyber
     <iosPod name="GoogleMobileAdsMediationInMobi"/>      # InMobi
-    <iosPod name="GoogleMobileAdsMediationIronSource"/>  # ironSource
     <iosPod name="GoogleMobileAdsMediationMaio"/>        # maio
     <iosPod name="GoogleMobileAdsMediationMintegral"/>   # Mintegral
     <iosPod name="GoogleMobileAdsMediationPangle"/>      # Pangle

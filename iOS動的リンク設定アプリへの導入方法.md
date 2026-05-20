@@ -172,7 +172,6 @@ rm -rf FAN
 rm -rf Five
 rm -rf FiveCustomNativeAd
 rm -rf Fyber
-rm -rf IronSource
 rm -rf MaxMediationAdapter
 rm -rf Mintegral
 rm -rf UnityAds
