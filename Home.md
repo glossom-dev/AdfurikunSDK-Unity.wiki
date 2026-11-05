@@ -1,8 +1,7 @@
 ### 更新履歴
 * [[更新履歴]]
-* [[ver4.3.0の変更内容]]
+* [[ver4.2.x以前から4.3.0以降への移行について]]
 * [[ver3.x.x系から4.x.x系への移行について]]
-* [[Google Mobile Ads (GMA) SDK のバージョンに関する警告について]]
 
 ### SDKの導入及び更新
 * [[対応バージョン・要件]]
@@ -35,10 +34,8 @@
 * [[Privacy設定について]]
 * [[同アドネットワークの複数枠(マルチゾーン)設定]]
 * AdMobメディエーション
-  * [AdMob管理画面でメディエーションを作成](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMob管理画面でメディエーションを作成)
   * [[AdMobメディエーション実装方法]]
   * [AdMobメディエーション広告表示確認手順](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMobメディエーション広告表示確認手順)
-  * [[AdMobMCMでのアドネットワーク導入手順]]
 
 ### よくある質問
 * [[フリークエンシーキャップ]]
@@ -46,7 +43,6 @@
   * [[アプリ起動時にCrashが発生する時の対応方法]]
   * [iOS14以降の対応について](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/iOS14以降の対応について)
   * [iOSアプリ申請時の注意点](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/アプリ申請時の注意点)
-  * [[iOS動的リンク設定アプリへの導入方法]]
   * [[iOSトラブルシューティング]]
 * Android
   * [[Androidトラブルシューティング]]

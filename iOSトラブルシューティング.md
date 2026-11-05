@@ -2,7 +2,7 @@
 
 ## AdMob ネイティブ広告ロード時クラッシュする場合
 
-Xcodeプロジェクトの TARGETS「Unity-iPhone」→「Build Phases」→「Copy Bundle Resources」にXcodeプロジェクト内の「Pods/AdfurikunSDK-iOS/adnetworks/AdMob/MovieNativeAdView6019.xib」 ファイルを追加して下さい。
+Xcodeプロジェクトの TARGETS「Unity-iPhone」→「Build Phases」→「Copy Bundle Resources」に「Adfurikun-SPM-AdMob/Sources/MovieNativeAdView6019.xib」 ファイルをドラッグ＆ドロップして追加して下さい。
 
 ![Localization](images/setting/ios_admob_native.png)
 

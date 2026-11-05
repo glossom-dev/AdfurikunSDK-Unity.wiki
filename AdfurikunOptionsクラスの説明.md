@@ -11,7 +11,7 @@ public static void SetMovieSoundState(bool state)
 
 広告音コントロール可能なアドネットワーク(<a href="https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/広告音コントロール可能なアドネットワーク">iOS</a>, <a href="https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/広告音コントロール可能なアドネットワーク">Android</a>)の広告の、音声出力の設定を行います。<br>
 デフォルトの設定は以下の通りです。
-- リワード広告：音声有り
+- 動画リワード広告：音声有り
 - インタースティシャル広告：音声有り
 - ネイティブ広告：音声無し
 
@@ -58,3 +58,12 @@ public static void SetDebugMode(bool mode)
 `false` | OFF
 
 アドフリくんSDKのDebug Logを出力するかを設定します。
+
+---
+
+```C#
+public static string Version()
+```
+
+アドフリくんSDK（iOS / Android）のバージョンを文字列で返します。<br>
+iOS / Android 以外のプラットフォームでは`"unknown"`を返します。

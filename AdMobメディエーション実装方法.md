@@ -1,52 +1,33 @@
-# AdMobメディエーションを利用した実装方法
-AdMobメディエーションを利用してアドフリくんの広告を表示することができます。<br>
-実装手順に従い、各広告を導入してください。<br>
+# AdMobメディエーション実装方法
+AdMobメディエーションを実装するための手順です。<br>
 追加情報については、[AdMob公式ガイド](https://developers.google.com/admob/unity/mediation?hl=ja)を参照してください。
 
- ## AdMob管理画面でメディエーションを作成<a id="admob-01"></a>
- 
- [AdMob管理画面でメディエーションを作成](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMob管理画面でメディエーションを作成)ページを参考に作成してください。
+## 1. AdMob管理画面でのアプリ登録・メディエーション作成<a id="admob-01"></a>
 
-## AdMob Mediation Adapter 導入
+### アプリ登録
 
-### アドフリくんSDKの導入
+AdMob管理画面でアプリを登録してください。<br>
+ストア審査前のアプリは、非公開アプリとして登録してください。詳細は[AdMobヘルプ](https://support.google.com/admob/answer/9989980?hl=ja)を参照してください。
 
-[こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/tags)のGitHubリポジトリから最新の「AdfurikunDependencies.xml」ファイルをダウンロードし、プロジェクト内に「Assets/Adfurikun/Editor」フォルダを作成してファイルをコピーします。<br><br>
+登録したアプリのIDは、[3. アプリへのAdMob広告の実装](#3-アプリへのadmob広告の実装)で必要になります。
 
-### 導入するアドネットワークの情報選択
+### メディエーション作成
 
-上記のファイルの中には、Androidの場合はアドフリくんがサポートする全てのアドネットワーク情報が、iOSの場合には一部Dynamic FrameworkのアドネットワークとAdMob Mediation Adapterの情報がコメントアウトされています。導入予定のアドネットワークの情報に合わせてファイルを修正してください。
+[AdMob管理画面でメディエーションを作成](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMob管理画面でメディエーションを作成)ページを参考に作成してください。
 
-#### Android
+## 2. AdMobメディエーション及びアドネットワーク（アドフリくん含む）導入
 
-**androidPackages** Sectionに定義されているアドネットワークおよびアドフリくんSDKが導入されます。導入しないアドネットワークや開発環境に合わせて必要の無い内容については削除してください。<br>
+[[AdMobメディエーション及びアドネットワーク（アドフリくん含む）導入方法]]ページを参考に、アドフリくんSDK、AdMob SDK及びアドネットワークの導入を行ってください。<br>
+同ページの手順を実施することで、以下の必要なSDK・アダプタの導入がすべて完了します。
+- アドフリくんSDK
+- 各アドネットワークSDK（および メディエーションアダプタ）
 
-また、アプリ側でProGuardを使用する場合、[Androidの導入手順](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/アドフリくんSDKの導入#5-proguardの設定)からProGuard内容の「動画リワード ProGuard設定」部分を上書きしてください。
+## 3. アプリへのAdMob広告の実装
 
-#### iOS
-
-**iosPods** Sectionに定義されているアドネットワークおよびアドフリくんSDKが導入されます。<br>
-AdfurikunDependencies.xmlファイルにはデフォルトでAdMob Mediation Adapterファイルが導入されないようにコメントアウトされています。**必ず下記のようにコメント処理を削除**してください。<br>
-
-```
-<iosPod name="AdfurikunSDK-iOS/AdMobMediationAdapterUnity" minTargetSdk="13.0" version="x.y.z" />
-```
-
-Androidと同様、導入しないアドネットワークや開発環境に合わせて必要ない内容については削除してください。<br>
-
-AppLovinやmaioなどは、AdfurikunDependencies.xmlファイル内のコメントにもあるようにDynamic Framework形式のためXcode Projectの設定変更が必要です。手動で対応するか[マニュアル](https://github.com/glossom-dev/AdfurikunSDK-Unity/wiki/SDKの更新#ios)を参考にしてPostProcessファイルを修正することで自動対応ができます。PostProcessファイルは[こちら](https://github.com/glossom-dev/AdfurikunSDK-Unity/blob/master/AdfurikunMovieRewardPostProcess.cs)からも確認出来ます。
-
-### アドフリくんSDKの更新
-
-アドフリくんSDKを更新する時にも同じ方法で、最新のAdfurikunDependencies.xmlファイルをダウンロードして既存のファイルを差し替えることでSDKの更新ができます。
-
-## AdMobの実装
-
-AdMobの実装方法通りにアプリケーションの方で実装をしてください。<br>
-[AdMobの実装マニュアル](https://developers.google.com/admob/unity/quick-start?hl=ja)<br>
+AdMobメディエーション及びアドネットワーク（アドフリくん含む）導入後、[AdMobの実装マニュアル](https://developers.google.com/admob/unity/quick-start?hl=ja)を参考に、アプリ側でAdMob広告の初期化・読み込み・表示を実装してください。
 上記の手順通りにAdMobの管理画面設定とAdMob Mediation Adapterの導入、AdMobの実装に問題なければ、アドフリくんに関する追加実装なしでアドフリくんの広告枠に設定されているアドネットワークの再生ができるようになります。
 
-## アドフリくんSDKの機能設定
+## 4. アドフリくんSDKの機能設定
 
 AdMobメディエーションでアドフリくんSDKがサポートする機能を使う場合には、AdfurikunAdMobMediationExtrasを使うことで実装ができます。
 
@@ -66,6 +47,11 @@ var customParams = new Dictionary<string, string>() {
 };
 mediationExtras.SetCustomParams(customParams);
 mediationExtras.SetLoadTimeout(3.0f);
+var adnetworkInformation = new Dictionary<string, int>() {
+             {"6000", 10},
+             {"6001", 20}
+};
+mediationExtras.SetAdnetworkInformation(adnetworkInformation);
 mediationExtras.SetNativeAdSize(320, 180);
 
 mediationExtras.SetupMediationExtras(adRequest);
@@ -149,6 +135,14 @@ public void SetLoadTimeout(float timeout)
 ```
 
 ```cs
+アドネットワーク配信比率の上書き設定（キー: アドネットワークキー、値: 配信比率）
+AdMobのテストモードが有効な場合のみ動作します。指定したアドネットワークの配信比率が管理画面の設定によらず上書きされ、指定していないアドネットワークの配信比率は0になります。
+※ 本番リリース時は削除してください。
+
+public void SetAdnetworkInformation(Dictionary<string, int> adnetworkInformation)
+```
+
+```cs
 NativeAdのサイズの設定
 
 public void SetNativeAdSize(int width, int height)
@@ -179,6 +173,6 @@ mediationExtras.SetupMediationExtras(adRequest);
 
 ```
 
-## アドフリくん広告の表示確認手順
- 
-  [AdMobメディエーション広告表示確認手順](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMobメディエーション広告表示確認手順)ページを参考に広告の表示確認を行なってください。
+## 5. アドフリくん広告の表示確認手順
+
+[AdMobメディエーション広告表示確認手順](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMobメディエーション広告表示確認手順)ページを参考に広告の表示確認を行なってください。

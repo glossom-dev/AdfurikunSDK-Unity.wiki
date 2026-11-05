@@ -2,6 +2,7 @@
 
 > [!NOTE]
 > アドフリくん Unity SDK は [External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity) を利用しています。<br>
+> **バージョン 1.2.187 以上**が必要です。<br>
 > 利用しない導入方法をご希望の際は問い合わせお願いします。
 
 1. アドフリくんを導入する Unity プロジェクトを開きます。 
@@ -16,12 +17,9 @@
      - External Dependency Managerを利用した、Android関連ライブラリを取得するために、Auto-Resolutionを活性化する必要があります。
        - Assets -> External Dependency Manager -> Android Resolver -> Settings -> Enable Auto-Resolutionをチェック
    - iOSの場合
-     - [CocoaPods](https://cocoapods.org) 1.14.2バージョン以上が必要になります。
-       - Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、以下項目のチェックを外してOKを押して下さい。
-         - 「Add use_frameworks! to Podfile」 チェックする
-         - 「Link frameworks statically」 チェックする
-         - 「Always add the main target to Podfile」 チェックを外す
-    
-![Sdk Setting](images/setting/1-1-1.png)
+     - Unityのメニューバーより、Assets -> External Dependency Manager -> iOS Resolver -> Settings を開き、「Swift Package Manager Enabled」がONになっている事を確認してOKを押して下さい。
 
 7. 導入するアドネットワークの指定を行います。詳細については[SDKの更新ページ](SDKの更新#adfurikundependenciesxml-の内容について)にあるアドフリくん iOS・Android SDK及びアドネットワークSDK 更新方法をご参考下さい。
+
+8. (Androidの場合のみ) アプリ側でProGuardを使用する場合は、ProGuardの設定を行います。
+   - [AndroidのProGuardの設定](https://github.com/glossom-dev/AdfurikunSDK-Android/wiki/ProGuardの設定)に記載されている内容を、プロジェクト内の`Assets/Plugins/Android/proguard-user.txt`に設定してください。
