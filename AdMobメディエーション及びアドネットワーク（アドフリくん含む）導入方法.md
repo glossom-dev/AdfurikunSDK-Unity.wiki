@@ -15,7 +15,7 @@ iOSでは、アドネットワークを以下のように導入してくださ�
 | 導入先 | 導入するアドネットワーク |
 | --- | --- |
 | アドフリくん配下 | Maio、AfiO(AMoAd)のみ |
-| AdMob配下 | AppLovin、Five、Fyber、InMobi、Mintegral、Pangle、UnityAds、Vungle（Maioは除く） |
+| AdMob配下 | AppLovin、FIVE（LINE）、Fyber、InMobi、Mintegral、Pangle、UnityAds、Vungle（Lift Off） |
 
 > [!WARNING]
 > **iOSではAdMob配下にMaioのMediation Adapterは導入しないでください。**<br>
