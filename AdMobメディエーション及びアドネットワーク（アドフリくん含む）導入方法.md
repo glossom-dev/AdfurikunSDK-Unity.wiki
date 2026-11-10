@@ -14,7 +14,7 @@ iOSでは、アドネットワークを以下のように導入してくださ�
 
 | 導入先 | 導入するアドネットワーク |
 | --- | --- |
-| アドフリくん配下 | Maio、AfiO(AMoAd)のみ |
+| アドフリくん配下 | Maio、AfiO(AMoAd) |
 | AdMob配下 | AppLovin、FIVE（LINE）、Fyber、InMobi、Mintegral、Pangle、UnityAds、Vungle（Lift Off） |
 
 > [!WARNING]
