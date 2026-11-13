@@ -3,11 +3,8 @@
 > [!WARNING]
 > このページは、[[AdMobメディエーションでのアドフリくん連携方法]]で使用する手順です。iOSのみ対応しています。Androidは対象外です。
 
-Unity環境ではExternal Dependency Manager For Unityを利用してアドフリくんSDKとAdMob Pluginを導入しています。
-
-[アドフリくんSDKを導入する手順](https://github.com/glossom-dev/AdfurikunSDK-Unity/wiki/SDKの更新)
-
-[iOSの導入手順](https://github.com/glossom-dev/AdfurikunSDK-iOS/wiki/AdMobメディエーションでのSDK導入方法)
+Unity環境では、[External Dependency Manager for Unity](https://github.com/googlesamples/unity-jar-resolver#external-dependency-manager-for-unity)を利用して、`AdfurikunDependencies.xml`に記載したアドフリくんSDK、AdMob SDK及びアドネットワークSDKをiOSプロジェクトに導入します。<br>
+このページの手順だけで、必要なSDK・アダプタの導入が完了します。
 
 ## 導入するアドネットワークの構成
 
@@ -25,7 +22,7 @@ Unity環境ではExternal Dependency Manager For Unityを利用してアドフ�
 
 ## 導入手順
 
-Unity環境下でアドフリくんSDK、AdMob及び導入するアドネットワークSDKを導入する手順は下記になります。詳細内容は上記のマニュアルページを参考にしてください。
+Unity環境下でアドフリくんSDK、AdMob及び導入するアドネットワークSDKを導入する手順は下記になります。
 
 導入方法は、アドフリくんSDKのバージョンによって異なります。アドフリくんSDK 4.5.0以上ではSwift Package Manager(SPM)、4.4.0以下ではCocoaPodsで導入します。
 
@@ -115,6 +112,9 @@ AdMob SDKのPackageは必須です。AdMob配下で配信するアドネット�
 
 ### アドフリくんSDK 4.4.0以下
 
+<details>
+<summary><u><b>手順を表示</b></u></summary>
+
 アドフリくんSDK 4.4.0以下では、`AdfurikunDependencies.xml`の **iosPods** Sectionに定義されているアドフリくんSDKおよびアドネットワークが、CocoaPods経由で導入されます。
 
 1. `AdfurikunDependencies.xml`の **iosPods** Sectionには、アドフリくん配下のアドネットワークとしてMaioとAfiOのみを記載し、それ以外のアドネットワークは削除してください。
@@ -151,6 +151,8 @@ AdMob SDKのPackageは必須です。AdMob配下で配信するアドネット�
     <iosPod name="GoogleMobileAdsMediationVungle"/>      <!-- Vungle -->
   </iosPods>    
 ```
+
+</details>
 
 ## アドフリくんSDKの更新
 
