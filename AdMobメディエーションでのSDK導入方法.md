@@ -13,7 +13,7 @@ Unity環境では、[External Dependency Manager for Unity](https://github.com/g
 | 導入先           | 導入するアドネットワーク                                                               |
 | ---------------- | -------------------------------------------------------------------------------------- |
 | アドフリくん配下 | Maio、AfiO(AMoAd)                                                                      |
-| AdMob配下        | AppLovin、FIVE（LINE）、Fyber、InMobi、Mintegral、Pangle、UnityAds、Vungle（Lift Off） |
+| AdMob配下        | AppLovin、Five（LINE）、Fyber、InMobi、Mintegral、Pangle、UnityAds、Vungle（Lift Off） |
 
 > [!WARNING]
 > **AdMob配下にMaioのMediation Adapterは導入しないでください。**<br>
@@ -99,11 +99,13 @@ AdMob SDKのPackageは必須です。AdMob配下で配信するアドネット�
 | :--------------- | :--------------------------------------------------------------------- |
 | AdMob            | https://github.com/googleads/swift-package-manager-google-mobile-ads   |
 | AppLovin         | https://github.com/googleads/googleads-mobile-ios-mediation-applovin   |
-| Five             | https://github.com/googleads/googleads-mobile-ios-mediation-line       |
+| Five（LINE）     | https://github.com/googleads/googleads-mobile-ios-mediation-line       |
 | Fyber            | https://github.com/googleads/googleads-mobile-ios-mediation-dtexchange |
 | InMobi           | https://github.com/googleads/googleads-mobile-ios-mediation-inmobi     |
+| Mintegral        | https://github.com/googleads/googleads-mobile-ios-mediation-mintegral  |
 | Pangle           | https://github.com/googleads/googleads-mobile-ios-mediation-pangle     |
 | UnityAds         | https://github.com/googleads/googleads-mobile-ios-mediation-unity      |
+| Vungle（Lift Off） | https://github.com/googleads/googleads-mobile-ios-mediation-liftoffmonetize |
 
 > [!WARNING]
 > MaioのMediation Adapter（`googleads-mobile-ios-mediation-maio`）は追記しないでください。Maioはアドフリくん配下で導入します。
@@ -154,10 +156,31 @@ AdMob SDKのPackageは必須です。AdMob配下で配信するアドネット�
 
 </details>
 
-## アドフリくんSDKの更新
+## 更新方法
+
+> [!NOTE]
+> AdMobメディエーションおよび導入いただいている各アドネットワークのSDKは、月に1回程度のペースでバージョンが更新されます。<br>
+> 安定した広告配信および計測を維持するため、適宜最新バージョンへの更新をご検討いただけますと幸いです。
+
+Unity環境では、iOSビルド時にExternal Dependency Managerが`AdfurikunDependencies.xml`の内容をもとにSDKを導入します。そのため、SDKを更新する場合は、Xcode上ではなく`AdfurikunDependencies.xml`に記載したバージョンを更新してから、再度iOSビルドを行ってください。
+
+### アドフリくんSDKの更新
 
 アドフリくんSDKを更新する時は、[共通](#共通)の手順1〜2と同じ方法で、最新の`AdfurikunDependencies.xml`ファイルをダウンロードして既存のファイルを差し替えてください。<br>
 差し替えた後は、[4.5.0以上](#アドフリくんsdk-450以上)／[4.4.0以下](#アドフリくんsdk-440以下)の手順と同様にファイルを修正してください。
 
 > [!NOTE]
 > アドフリくんSDKを4.4.0以下から4.5.0以上に更新する場合、導入方法がCocoaPodsからSwift Package Manager(SPM)に変わります。[アドフリくんSDK 4.5.0以上](#アドフリくんsdk-450以上)の手順に従って`AdfurikunDependencies.xml`を修正してください。
+
+> [!WARNING]
+> `AdfurikunDependencies.xml`を差し替えると、追記したAdMob SDKおよびMediation Adapterの記載もなくなります。差し替えた後は、AdMob SDKおよびMediation Adapterを再度追記してください。
+
+### AdMob SDKおよびMediation Adapterの更新
+
+AdMob SDKおよびAdMob配下で配信するアドネットワークのMediation Adapterを更新する時は、`AdfurikunDependencies.xml`に追記した記載のバージョンを書き換えます。
+
+- アドフリくんSDK 4.5.0以上: 追記した **remoteSwiftPackage** の`version`を、更新後のバージョンに書き換えてください。導入可能なバージョンは、各リポジトリURLから確認できます。
+- アドフリくんSDK 4.4.0以下: 追記した **iosPod** に`version`を指定している場合は、更新後のバージョンに書き換えてください。
+
+AdMob SDKを更新する場合は、AdMob配下のアドネットワークのMediation Adapterも併せて更新してください。<br>
+書き換えた後、再度iOSビルドを行うと、更新後のバージョンが導入されます。
