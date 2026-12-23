@@ -1,3 +1,16 @@
+> [!NOTE]
+> Privacy 設定の API は、**広告タイプを問わず、広告枠の初期化より前**に呼び出してください。
+> 広告タイプごとの初期化処理は、次のとおりです。
+>
+> |広告タイプ|初期化処理|
+> |:--|:--|
+> |動画リワード|`new AdfurikunMovieReward(appId)`|
+> |インタースティシャル|`new AdfurikunInterstitial(appId)`|
+> |ネイティブ|`new AdfurikunNativeAd(appId)`|
+> |バナー|`new AdfurikunBanner(appId)`|
+> |レクタングル|`new AdfurikunRectangle(appId)`|
+> |アプリ起動時|`new AdfurikunAppOpenAd(appId)`|
+
 ## GDPR関連の設定方法
 
 アプリを EU 圏内のユーザー向けに提供する場合、個人情報の利用に関してユーザーから適切な同意を得る必要があります。<br>
